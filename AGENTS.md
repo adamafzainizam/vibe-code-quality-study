@@ -171,19 +171,32 @@ rate at 250 candidates (`scripts/collect_license_base_rate.py`,
 clean-subset probe (`scripts/clean_subset_analysis.py`), the four-language screen
 (`scripts/screen_languages.py`), and `docs/second-pass-2026-11-27.md` with all of it.
 
-**Screen is done (2026-11-30).** `data/lang_screen.csv` holds 930 screened candidates:
-260 each for TypeScript / JavaScript / Rust (the target), plus Java held at 150 from the
-previous session.
+**Screen is uncapped and re-run (2026-11-30).** `data/lang_screen.csv` holds 4082 screened
+candidates, all distinct repos:
 
 | language | screened | verifiable | independent (bot or artefact) |
 |---|---|---|---|
-| TypeScript | 260 | 214 | 127 (19 bot, 108 artefact) |
-| JavaScript | 260 | 207 | 94 (23 bot, 71 artefact) |
-| Rust | 260 | 177 | 99 (25 bot, 74 artefact) |
-| Java | 150 | 71 | 28 (6 bot, 22 artefact) |
+| TypeScript | 1500 | 1405 | 809 (149 bot, 660 artefact) |
+| JavaScript | 1121 | 1047 | 539 (90 bot, 449 artefact) |
+| Rust | 1000 | 893 | 498 (86 bot, 412 artefact) |
+| Java | 461 | 347 | 165 (26 bot, 139 artefact) |
 
-JS and Rust reached 260 without exhausting the query families; the cap, not the supply,
-ended both runs, so per-language ceilings are a choice rather than a constraint.
+Supply was never the constraint: `data/search_supply.txt` (§ census) shows 10k+ search
+hits per language, and the earlier 260-per-language cap was a choice. Two things lifted the
+yield: `--pages 10` (to the API's 1000-result ceiling per query) and `--extra-families`,
+which added `topic:claude-code` (22k hits), `topic:cursor` (5k) and the builder cohort
+(`built with lovable` 2.1k, `v0.dev` 1.1k, `bolt.new` 0.7k) that the baseline six never
+reached. The rate-limiting factor is the 5000 core calls/hour budget, roughly 2500
+candidates/hour, and the JS walk was stopped at 1121 with the cap unreached once the
+per-language need was met.
+
+Java stopped at 461, not on a cap: its families exhaust there.
+
+**Not yet done for the new rows:** `data/artifact_strength.csv` still covers only the 275
+artifact-tier repos from the 260-per-language run. The 1660 artifact-tier rows now on disk
+need the same strength pass before the R3 counts below can be recomputed, so the R3 numbers
+quoted further down are still the small-run numbers (TS 81, JS 69, Rust 77, Java 23) and
+will rise roughly in proportion to the artefact column above.
 
 **The evidence rule was measured before being tightened**
 (`scripts/probe_claude_artifact.py`, `scripts/artifact_strength.py`,

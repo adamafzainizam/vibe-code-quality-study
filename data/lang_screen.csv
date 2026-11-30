@@ -3030,3 +3030,1054 @@ javascript,Secra-Solutions/Conector,6,15918,2026-10-15,mit,118,,,1,1,0,readme,to
 javascript,GermaVinsmoke/react-custom-cursor,5,2783,2021-06-12,none,8,,,0,0,0,query-only,topic:cursor language:javascript stars:1..50
 javascript,erayendes/oduncu,5,6264,2026-08-19,mit,5,,,1,1,0,readme,topic:cursor language:javascript stars:1..50
 javascript,gchahal1982/pixeljury,5,1234,2026-06-14,mit,29,claude,,1,1,1,artifact,topic:cursor language:javascript stars:1..50
+rust,herval/littleguys,50,11722,2026-10-06,mit,74,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,yetidevworks/bosun,50,5093,2026-04-11,mit,85,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ProjectHax/muxel,50,13651,2026-06-24,gpl-3.0,240,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,jaynlabs/jaynshare,49,4781,2026-09-14,mit,172,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,codeprakhar25/agentdiff,49,361,2026-03-27,apache-2.0,35,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,DataZooDE/anofox-forecast,49,33489,2025-10-20,noassertion,62,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,BetaBots-LLC/callimachus,49,6564,2026-06-17,agpl-3.0,79,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,amalucelli/dffy,49,6546,2026-11-14,mit,255,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ToruAI/openspec-ui,48,4897,2025-12-31,mit,14,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,njbinbin-piscis/openpiscis,48,6759,2026-02-28,noassertion,106,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,murongg/Tervia,47,16044,2026-10-13,mit,601,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,braincompany/sessiongrep,47,1475,2026-05-08,apache-2.0,18,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,oborchers/proqi,47,8664,2026-08-23,mit,979,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,arvelvale/orrery,46,35465,2026-09-14,mit,33,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,brunorodmoreira/cam,46,672,2026-11-11,apache-2.0,28,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Nalu-Lab/shifu,46,40020,2026-08-23,mit,98,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,jeapostrophe/jc,46,12932,2026-03-03,mit,394,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,eliransu/enterplace,46,12104,2026-11-15,noassertion,213,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,vaporif/parry-guard,46,489,2026-02-17,mit,70,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,jacksonjp0311-gif/Perci,45,17475,2026-07-15,noassertion,100,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,munimtechnologies/munim-computer-use,45,2383,2026-09-05,apache-2.0,30,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,pierlink/Pierlink,44,11438,2026-10-28,noassertion,457,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ARahim3/tuipo,44,3092,2026-06-01,apache-2.0,21,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,EtienneChollet/ontomics,44,19988,2026-03-27,mit,36,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Sheernox/cedr,44,6291,2026-10-29,apache-2.0,118,claude|copilot|cursor|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,untra/operator,44,11309,2025-12-22,mit,464,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,majiayu000/vibeguard,43,11034,2026-02-14,mit,34,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,hunhee98/pluck,43,8520,2026-05-15,mit,47,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,CES-Ltd/Lumi,42,18072,2026-05-10,mit,144,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,warpforgehq/warpforge,41,15113,2026-03-22,mit,641,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,Manavarya09/relay,41,14332,2026-04-05,mit,43,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,rayline-ai/rayline-cli,41,4655,2026-06-19,apache-2.0,95,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,buhuipao/agent-console,41,4243,2026-07-18,apache-2.0,53,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Prismer-AI/signet,40,36450,2026-03-29,apache-2.0,54,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,0xferrous/agent-box,40,1153,2026-01-18,mit,21,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,YuvalSarel1/cones,40,22939,2026-09-12,apache-2.0,86,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,librejustice/librejustice,40,12373,2026-07-02,apache-2.0,1063,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ngmeyer/librarian-mcp,40,210,2026-04-11,mit,12,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,basecompute/superfluid,40,25645,2026-10-08,apache-2.0,287,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,hsuanshao/TeamAgentMemory,39,2673,2026-10-18,apache-2.0,139,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ZtestAi/z-switch,39,2603,2026-07-16,mit,19,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,railyard-dev/railguard,39,757,2026-03-09,mit,56,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,russmckendrick/tokenuse,39,2969,2026-04-29,mit,102,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,IuCC123/CLIProxyAPI-Rust,39,10852,2026-10-02,unlicense,45,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,hey-pu/Willow,39,1277,2026-11-20,mit,40,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Nemo-Illusionist/claude-code-account-switcher,38,1120,2026-02-13,mit,49,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,haishishushu/cc-usage,37,3148,2026-09-22,none,39,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,fagemx/edda,37,8297,2026-02-19,apache-2.0,471,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,connerohnesorge/conclaude,37,3261,2025-08-13,none,20,claude,Copilot,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,Anbu-00001/Anamnesis,37,5319,2026-06-06,mit,24,claude,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,hagan/claudia-statusline,37,2349,2025-08-23,mit,137,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,fwdai/fletch,37,40493,2026-05-25,agpl-3.0,562,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,termlet/termlet,37,9865,2026-11-15,agpl-3.0,646,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,perch-code/perch,37,23521,2026-09-27,apache-2.0,268,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,groupbees/pollen,37,759,2026-09-03,apache-2.0,33,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,lucasvtiradentes/tscanner,36,10719,2025-11-12,mit,169,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,onsails/right-agent,36,19967,2026-03-21,apache-2.0,381,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,sleepinginsummer/agent-database-cli,36,859,2026-04-30,mit,35,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,dengmengmian/muxlayer,36,27874,2026-05-13,mit,203,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,uzyn/aimx,36,9050,2026-04-09,mit,61,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,hetpatel-11/agent-hop,36,1030,2026-08-07,mit,25,cursor,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,dataviz-rs/dataviz,36,3504,2025-01-03,mit,77,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,empathic/clash,35,5803,2026-01-27,noassertion,375,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,quangdang46/hashline,35,5334,2026-03-08,mit,51,,Copilot,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,imjustprism/borer,35,21417,2026-10-18,agpl-3.0,853,claude|cline_roo|copilot|cursor|mcp|windsurf,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,paperfoot/autoresearch-cli,35,3851,2026-03-23,mit,25,cursor|windsurf,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,unalome-ai/unalome-firewall,35,921,2026-03-19,none,18,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,FurbySoup/quell,35,5617,2026-03-13,mit,38,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,roboticforce/remembrallmcp,34,446,2026-04-02,none,51,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,alexandephilia/clov-ai,34,3103,2026-03-05,mit,68,,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,uwuclxdy/ollama-lmstudio-proxy,34,2641,2025-05-24,apache-2.0,123,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,pilc80/claudegpt,34,1652,2026-05-02,mit,62,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,GiggleLiu/cryochamber,34,8328,2026-02-22,mit,133,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,WillNigri/Agentic-Tool-Optimization,34,7954,2026-03-17,mit,195,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,lexmount/abyss-rs,34,4326,2026-08-27,mit,393,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,btsouth/ceiling,34,45389,2026-07-12,mit,242,,Copilot,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,kaichen/claco,34,3835,2025-06-20,mit,13,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,haymon-ai/dbmcp,33,5496,2026-03-14,mit,331,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,aryehlev/PeerHarness,33,2332,2026-11-09,apache-2.0,222,,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,majiayu000/remem,33,30509,2026-02-20,mit,1305,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ronitgupta138/BurnRate,32,238,2026-10-10,mit,54,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,agentic-dev3o/sandbox-shell,32,268,2026-01-21,mit,32,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,CaydenChik/doover,32,2934,2026-07-06,apache-2.0,31,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,SergKam/FlyCrys,32,6242,2026-03-18,mit,54,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Krigsexe/ai-rsk,31,430,2026-03-14,mit,13,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,seite-sh/seite,31,4821,2026-02-20,mit,157,claude|cursor|mcp,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,abubakarsiddik31/skill-manager,31,29417,2026-08-13,mit,33,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,LeON-Nie-code/tmux-workbench,31,2625,2026-07-01,mit,8,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,dean0x/skim,31,15312,2025-10-06,mit,495,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,CodeForBreakfast/beady-eye,31,14561,2026-09-06,apache-2.0,192,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,thomaspeklak/agent-sandbox,30,2064,2026-02-26,mit,233,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,systempromptio/systemprompt-template,30,41449,2025-12-11,noassertion,1344,claude|mcp,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,DeliciousBuding/codex-browser-bridge,30,3158,2026-05-16,mit,12,,Copilot,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,aryanbhosale/sh-guard,30,313,2026-04-04,gpl-3.0,44,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ChrisZhangJin/nanopi,30,5228,2026-08-05,mit,151,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,mcc0x/milo,30,18781,2026-11-18,mit,222,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,quangdang46/openproxy,30,21941,2026-05-08,mit,552,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,alpcanaydin/kuzgun,29,9666,2026-09-28,mit,428,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,odysa/mini-claw-code,29,8814,2026-02-21,mit,143,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,OgnjenAdzic28/hush,29,703,2026-11-15,mit,99,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Kaseban/baton,29,899,2026-07-06,apache-2.0,17,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,termaxa/termaxa,29,3062,2026-07-04,apache-2.0,45,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,AI-Eden/eden-skills,29,41410,2026-02-13,mit,116,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,abhishekgahlot2/meow-ssh,28,12435,2026-02-22,noassertion,5,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,tranhuuhuy297/cliccy,28,633,2026-06-02,mit,17,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,damkandev/hilo,28,5734,2026-11-13,mit,1065,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,seaavey/SRouter,28,23559,2026-08-09,mit,267,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,shuntaka9576/agentoast,28,25452,2026-02-14,mit,38,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Pistifeju/Chord,28,7923,2026-11-21,mit,123,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,thegeneralist01/tern-projects,28,4184,2026-10-15,mit,27,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,jxpeng98/qiongli,28,43822,2026-02-27,mit,302,claude,codex,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,wisnuwiry/padu,27,16991,2026-08-31,gpl-3.0,240,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,caioniehues/herdmates,27,1213,2026-07-15,mit,23,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,unknown-studio-dev/hoangsa,27,2473,2026-03-10,mit,201,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,miiiiiiich/agent-walker,27,23337,2026-06-12,apache-2.0,149,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,bscott/rdc,27,290,2026-09-04,gpl-3.0,31,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,rikeda71/ghostty-pane-splitter,27,1890,2026-02-28,mit,5,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,stephanecot/prisme_snes,26,5108,2026-07-21,none,91,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,jholhewres/devpit,26,22571,2026-09-08,apache-2.0,1137,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,schpet/jjagent,26,383,2025-09-28,isc,16,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,su-yunhe/AgentMeter,26,1736,2026-06-26,none,9,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,anton-abyzov/ccx-rs,26,679,2026-03-31,mit,77,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ahilles107/gravity,26,8032,2026-09-08,mit,180,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,gabrielkoerich/orch,26,12663,2026-02-22,mit,289,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,flipbit03/forestui,26,1131,2026-01-14,mit,29,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,0xvasanth/gespan,26,49328,2026-10-23,mit,1222,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Wangnov/gewe-cc,26,11932,2026-01-04,mit,9,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Wally869/claude_agent_sdk_rust,26,268,2025-10-17,none,29,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ryo-ebata/cc-audit,26,2296,2026-01-24,mit,155,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,hopoduck/agent-toast,26,48324,2026-02-04,mit,25,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,BiteFoundry/atlassian,25,4169,2026-11-15,mit,114,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,Fail-Safe/Noema,25,3185,2026-03-29,mit,68,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,grimmerk/memsaga,25,5483,2026-10-13,mit,23,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,OKTW-Network/Translator-Overlay,25,2396,2026-08-16,unlicense,102,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,TardisBooo/ai-coding-daily-report,25,156,2026-09-17,mit,10,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,archit15singh/lorevell,25,2353,2026-02-27,mit,20,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,marjoballabani/hypergrep,25,193,2026-03-29,mit,16,claude|copilot|cursor|windsurf,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Mirantis/prism,25,15681,2026-05-21,apache-2.0,545,claude|copilot,Copilot|claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,dhkts1/tcr,25,31562,2026-07-17,noassertion,516,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,saleem-hadad/nodus,25,31850,2026-09-30,mit,776,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,sunerpy/codegraph-rust,24,14321,2026-06-12,mit,655,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,199-biotechnologies/whatsrust,24,1067,2026-02-25,mit,14,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Soushi888/holochain-agent-skills,24,603,2026-03-12,noassertion,17,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,diogochaves/omabox,24,19778,2026-09-25,mit,145,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,jeffarese/herdr-agent-grid,24,8335,2026-10-04,mit,27,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,rainyflash/agent-room,24,31394,2026-08-25,mit,1029,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,vynazevedo/first-plan,24,2734,2026-05-05,mit,85,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,AliHamzaAzam/repomon,24,46627,2026-05-29,apache-2.0,174,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,aiconnai/agentshield,24,1907,2026-02-14,noassertion,245,claude|cursor|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,zhuchongba-01/AgentSessionManager,24,8682,2026-09-06,mit,32,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,27medkamal/tmux-agent-wizard,24,25792,2026-10-28,mit,343,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,illien-dev/svipall,24,23317,2026-09-03,agpl-3.0,372,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,sirmews/claude-hook-advisor,24,460,2025-07-22,noassertion,10,,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,glslang/windbg-mcp,24,25503,2026-05-30,mit,64,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,akiselev/debugger-cli,24,2777,2026-01-18,gpl-3.0,45,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,hamish-mackie/sloop,23,2858,2026-07-15,apache-2.0,94,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,terrizoaguimor/celiums-memory,23,1870,2026-04-08,apache-2.0,75,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,websines/codegraph-mcp,23,183,2026-02-12,none,46,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,jordan-gibbs/knack-cli,23,1539,2026-05-27,mit,93,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,thusinh1969/BrighTO_Router,23,4760,2026-09-16,apache-2.0,25,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,racetozero/kiss,23,3118,2026-09-02,mit,168,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,tooluse-labs/perfetto-mcp-rs,23,3665,2026-04-12,apache-2.0,36,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Wangnov/shnote,23,2886,2025-12-15,mit,16,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,hansipie/ecotokens,23,9562,2026-03-07,mit,238,claude|copilot,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,xwfe/ccnm,23,9646,2026-09-04,mit,109,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Muvon/octofs,23,2013,2026-03-15,apache-2.0,138,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,joseph-lozano/flotilla,23,12659,2026-11-03,mit,157,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,asale-ai/asale,23,6106,2026-07-26,apache-2.0,92,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,eric8810/authy,22,558,2026-02-17,mit,75,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,solutionscay/skiff,22,23123,2026-09-28,mit,323,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,ruiboss-labs/lodelai,22,13293,2026-10-31,agpl-3.0,110,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,epicsagas/epic-harness,22,11445,2026-04-09,apache-2.0,130,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Alireza29675/teamctl,22,17269,2026-04-24,mit,94,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,EL4CTEO/anything-anything,22,7019,2026-11-24,mit,47,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Tripstack-Corp/spyc,21,36163,2026-05-14,bsd-3-clause,689,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,moabualruz/claude-code-cli-acp,21,129,2026-05-14,apache-2.0,48,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,softcane/cc-blackbox,21,12874,2026-04-22,mit,15,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ron3899/aftercode,21,11822,2026-06-16,noassertion,54,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,antkawam/claude-code-aws-gateway,21,2158,2026-03-16,mit,109,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,antonpme/auralis-pulse,21,2616,2026-04-14,mit,13,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,topos-sh/topos,21,22160,2026-07-02,apache-2.0,256,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,ezzy1630/Argyph,21,1367,2026-05-10,apache-2.0,138,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,xjeway/mcp-manager,21,6999,2026-03-21,mit,72,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,krishhgg/tokenstash,21,1274,2026-08-23,mit,45,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ironlint/ironlint,21,7126,2026-05-27,apache-2.0,93,claude,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,itsfutsy/OmegaStar,21,30542,2026-10-11,agpl-3.0,74,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,korjwl1/toki,21,4301,2026-03-08,mit,44,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,CogFlux/farhand,21,338,2026-09-19,mit,15,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,yamanahlawat/banshee,20,7994,2026-06-03,mit,97,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,OcHub-team/OcHub,20,13558,2026-07-23,gpl-3.0,284,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,icedmoca/neura,20,26131,2026-05-02,mit,748,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,shutootaki/gwm,20,1119,2025-06-26,mit,63,claude|cursor,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ashlrai/phantom-secrets,20,23000,2026-03-27,mit,351,claude|copilot|cursor,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,MikeK184/Recollect,20,29015,2026-09-16,apache-2.0,349,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,MySetsuna/ridge,20,41632,2026-04-13,none,594,claude|mcp,claude,0,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,mathdevie/devie-ai-quota-tracker,19,20706,2026-09-01,mit,27,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,MikkoParkkola/nab,19,11745,2026-01-16,mit,375,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Ex8-ca/memex8,19,2466,2026-05-02,mit,86,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Licoy/xiaobai-switch,19,8109,2026-08-05,none,64,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,190km/void,19,29784,2026-03-22,mit,40,claude,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Benpiaz/piaz-switch,19,5254,2026-10-16,noassertion,64,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,liqiongyu/agentpack,19,2629,2026-01-10,mit,213,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,afatmustafa/swapbar,19,1448,2026-10-18,none,19,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,lidge-jun/claude-e,19,405,2026-05-16,mit,16,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,EveningStudy/verre,19,15753,2026-11-23,mit,81,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,meilule/Jolu,19,41291,2026-10-21,none,374,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,joshLong145/ambits,19,3838,2026-02-03,mit,109,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,atilafassina/xavier,19,2920,2026-04-07,mit,14,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,gubidonius/peekme,19,29860,2026-09-26,apache-2.0,66,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,jerry-token/serialbot,18,5320,2026-11-17,gpl-3.0,93,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,frane/vibesurfer,18,12285,2026-05-08,apache-2.0,198,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ticpu/ccusage-statusline-rs,18,949,2025-09-30,mit,26,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,abhiunix/AgentHarbor,18,10948,2026-03-24,mit,124,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,epicsagas/alcove,18,7458,2026-03-06,apache-2.0,51,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Pushkinist/rMLX,18,14561,2026-06-06,apache-2.0,1478,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,JoshuaWang2211/ai-quota-deck,18,1800,2026-08-09,mit,18,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,DogaOztuzun/branchdeck,18,4194,2026-03-15,mit,96,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,aaronsb/claude-code-config,18,38251,2025-07-25,mit,48,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,GeRiY/callgraph,18,6867,2026-11-04,mit,739,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,1broseidon/hotline,18,49948,2026-08-19,apache-2.0,595,,codex,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,jamie8johnson/cqs,18,34828,2026-01-31,mit,425,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,dwgx/KiroStudio,18,10558,2026-06-30,noassertion,151,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,madeye/LianYaoHu,18,619,2026-07-07,mit,23,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ELY-Open-Source/ely-tea-party,18,32165,2026-10-16,mit,371,,Copilot,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,botminter/botminter,18,4272,2026-02-23,apache-2.0,157,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,msertdev/deadweight,18,272,2026-11-12,mit,11,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,K-dash/typemux-cc,18,665,2026-01-12,mit,47,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,CogniSwitch/KL4A,18,3639,2026-08-25,apache-2.0,193,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,ZachRouan/gridhand,17,478,2026-04-04,mit,29,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,RodCor/kimetsu,17,7361,2026-05-09,apache-2.0,182,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,zhaolianghz/clawbox,17,6114,2026-03-15,mit,54,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,nicholas-hoult/makit,17,5925,2026-06-21,apache-2.0,149,,cursor[bot],1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,btucker/midtown,17,33467,2026-01-25,mit,234,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,DhanushNehru/codeskeleton,17,100,2026-04-10,mit,12,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Hostingglobal-Tech/agent-broadcast,17,4050,2026-08-02,mit,7,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Ju571nK/lodeline,17,16783,2026-05-09,apache-2.0,522,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,talos-hq/clud,17,26764,2025-09-14,noassertion,963,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,owayo/token-burn,17,4999,2026-02-23,mit,94,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,MannixHu/agent-session-switch,17,29328,2026-02-10,mit,24,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,hongnoul/gwae,17,34013,2026-08-25,mit,107,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,tamdogood/parler-protocol,17,23016,2026-06-25,apache-2.0,35,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,grimoire-rs/grimoire,17,21046,2026-05-15,apache-2.0,333,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,bnomei/ilmari,17,1167,2026-03-13,mit,35,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,wenhanweime/herduck,17,18265,2026-08-16,noassertion,280,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,SaschaOnTour/rustqual,17,2906,2026-04-01,mit,629,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,getshepherd/shepherd,16,47769,2026-10-11,mit,174,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,eunomia-bpf/akeep,16,581,2026-07-27,mit,22,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,httpsphl/botloft,16,23266,2026-09-28,noassertion,770,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,dough654/tmux-enhance,16,638,2026-10-15,mit,14,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Kevin-Liu-01/Local-Search,16,27476,2026-07-20,mit,23,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,cross-entropy-ai/deck,16,5611,2026-04-13,none,173,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,agentpmhq/rogrep,16,378,2026-07-29,apache-2.0,74,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,6ixGODD/mine,16,2099,2026-07-23,mit,178,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,BroGlow/broglow,16,8990,2026-10-19,mit,33,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,yjhmelody/nanobot-rs,16,1425,2026-03-04,mit,117,claude|copilot,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,abnegate/magents,16,874,2026-08-29,mit,27,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,quangdang46/fast_file_search,16,11136,2026-05-09,mit,172,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,condense-chat/dense,16,579,2026-06-09,mit,43,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Eilodon/CALM,16,7399,2026-06-28,mit,174,claude|cursor|mcp,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,HeZeBang/keybearer,16,81,2026-06-12,none,6,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,li195111/claude-token-analyzer,15,532,2026-03-27,none,23,claude|mcp,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,wang5766171/jishu-hub,15,23348,2026-05-24,mit,230,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,SylphxAI/repomap,15,28377,2026-07-09,mit,27,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,0xKoda/tracekit,15,993,2026-02-13,none,18,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ay-bh/chat-history,15,1449,2026-03-19,mit,30,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,larkswitch/lark-switch,15,527,2026-08-18,mit,48,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,napxlexn/ailimits,15,27818,2026-06-10,gpl-3.0,193,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,dPeluChe/trs,15,8786,2026-03-19,mit,381,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ilhamnadhif/ternarycode,15,24295,2026-11-10,mit,139,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,cote-star/agent-chorus,15,11290,2026-02-08,mit,24,claude|cursor,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,bvolpato/omnisession,15,20919,2026-07-27,mit,241,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,lukasmalkmus/moneymoney,15,233,2026-04-20,mit,21,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Nat1anWasTaken/agent-notifications,15,440,2025-08-29,gpl-3.0,20,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,clauseo-ai/stetdoc,15,34585,2026-10-18,apache-2.0,922,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,dyshay/proxyclawd,15,150,2026-03-07,none,12,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ChaosRealmsAI/open-dynamic-workflow,15,1906,2026-06-02,mit,22,,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,FTCHD/switcheroo,15,3760,2026-09-08,mit,63,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,nekocode/agent-codemap,15,227,2026-01-30,none,12,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,LioraLabs/cliban,15,14933,2026-06-10,mit,117,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,gregce/deadreckon,15,29352,2026-05-13,none,254,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,joaoh82/yardsort,15,34639,2026-09-17,gpl-3.0,359,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,armgabrielyan/primer,15,362,2026-03-21,mit,36,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,tcsenpai/mycelium,15,4635,2026-03-14,mit,44,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,shunte88/eomoe,15,2695,2026-11-25,mit,45,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,MayberryDT/ibara,15,6743,2026-09-29,mit,342,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,usecastor/castor,15,28810,2026-08-24,agpl-3.0,73,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Hash-7777/HashMeterAi,14,4333,2026-06-10,apache-2.0,19,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,krishnashakula/toollens,14,1573,2026-10-29,mit,29,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,nodo-labs-uk/attention-queue,14,1955,2026-11-10,mit,78,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ejklock/living-docs-skill,14,4254,2026-06-19,noassertion,416,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,RayforceDB/raysense,14,3012,2026-04-30,mit,16,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,jayashankarvr/execkit,14,1517,2026-06-05,apache-2.0,52,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,mikeholp87/Tasky,14,4258,2026-11-02,mit,115,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,gilhyun/Octopal,14,36291,2026-04-06,mit,31,,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,HMAKT99/Agasthy,14,26969,2026-11-16,apache-2.0,76,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,HugoLopes45/llmstrip,14,886,2026-02-20,mit,14,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,majiayu000/ccstats,14,7223,2026-02-02,mit,208,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,shakibbinkabir/lintel,14,4099,2026-10-10,gpl-3.0,263,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,mmjang/herdr-omni,14,6878,2026-09-15,none,17,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,hraness/gobstopper,14,35397,2026-09-16,apache-2.0,121,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,radimsem/mithril,14,1867,2026-03-22,apache-2.0,207,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,xavierforge/grammar-watch,14,5768,2026-08-11,apache-2.0,12,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,stashbase/cli,14,7041,2023-10-06,apache-2.0,184,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,XartLab/code-intel-pipeline,14,9689,2026-05-26,mit,313,claude|mcp,claude,0,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,jmagly/agentic-sandbox,14,14606,2026-04-06,agpl-3.0,245,claude,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,AncientiCe/palace-rs,14,5597,2026-04-08,mit,89,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,xingkaixin/agent-dump,14,12558,2026-02-21,mit,113,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,corridor/gglint,14,1222,2026-10-23,apache-2.0,20,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,altafino/crazy,14,13538,2026-11-02,apache-2.0,104,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,onsails/ccsync,13,257,2025-10-27,mit,37,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,semlith/semlith,13,45060,2026-07-25,apache-2.0,238,claude,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,AperionAI/shield,13,2731,2026-05-12,noassertion,86,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,spotta85/anyagent,13,1866,2026-08-26,apache-2.0,36,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,haechan1103/kavranta,13,32957,2026-07-26,mit,164,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,agentsmith-tools/maintainer-agent,13,3016,2026-09-03,mit,250,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,bartlomein/oko,13,20519,2026-09-18,mit,37,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ArhanChaudhary/egg-solver,13,20249,2025-06-07,none,97,,claude|codex,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,allandecastro/headroom,13,1905,2026-05-26,mit,17,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,DataGrout/lumen,13,1260,2026-05-02,mit,19,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,zazencodes/tmux-agent-plane,13,5600,2026-11-02,gpl-3.0,54,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Stellenbosch-Technologies/rhebok,13,7021,2026-11-16,agpl-3.0,287,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Selnapenek/revisor,13,2776,2026-10-25,noassertion,61,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Bakaface/sakusen,13,5208,2026-03-04,none,226,claude|mcp,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,RoyZhao1991/LingShu,13,43713,2026-07-16,apache-2.0,2286,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,SpollaL/datasight,13,11220,2026-02-14,mit,23,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,craftowen/krill,13,46614,2026-10-15,apache-2.0,1752,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,painhardcore/blazing-rust,13,174,2026-11-07,mit,6,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,EL4CTEO/roblox-devforum-mcp,13,807,2026-03-30,mit,19,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,shin315/quota-station,13,19129,2026-11-01,noassertion,286,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,major7apps/tiingo-mcp,13,857,2026-04-13,mit,43,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,owayo/noslop,13,5167,2026-09-24,mit,119,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,montezuma-p/harken,13,783,2026-08-18,apache-2.0,29,claude,Copilot,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,vibenalytics/vibenalytics,13,10478,2026-02-21,mit,23,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,paperfoot/xmaster-cli,13,2189,2026-03-23,mit,134,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,coleleavitt/jsbeautify,12,3121,2026-10-13,mit,358,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,SamuelSchlesinger/chronicler,12,7592,2026-01-29,noassertion,157,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,nambean/Pygg,12,18107,2026-11-10,mit,78,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,aiWardsh/aiward,12,1022,2026-05-30,agpl-3.0,84,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ArcfluxResearch/dudes,12,16554,2026-10-10,apache-2.0,868,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,leox255/termem,12,1300,2026-06-15,none,22,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,AlexsJones/keychron-micro,12,70,2026-07-16,none,8,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,majiayu000/sage,12,19837,2025-07-15,mit,1141,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Buktal/cc-one,12,13733,2026-07-14,mit,109,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,micschr0/claudebar,12,26357,2026-06-18,mit,43,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,muchiny/bridge-mcp,12,11006,2026-01-25,mit,766,claude|mcp,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,eqtylab/agentbeam,12,698,2025-08-28,mit,14,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,prosperity-solutions/veld,12,15645,2026-03-11,mit,203,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,yiwen65/SkillDock,12,14239,2026-05-11,noassertion,22,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Khoahihi1/OnlyDEVS-Antigravity,12,3052,2026-11-22,none,20,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,GTKottman/mortiflix-music-oss,12,44582,2026-10-09,apache-2.0,1049,claude|mcp,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,youdie006/swapdex,12,10569,2026-07-03,mit,79,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,NailShakurov/logzip,12,13055,2026-04-22,mit,13,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,lukagray-dev/Operon,12,32509,2026-05-24,agpl-3.0,633,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,william1010121/token-speed,12,1471,2026-10-08,mit,7,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,larstalian/tincan,12,838,2026-10-11,apache-2.0,29,mcp,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,vinzify/Agent-Session-Hub,12,5806,2026-03-20,mit,17,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,SECBLOK/belay,12,10124,2026-07-03,agpl-3.0,256,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ImmuneFOMO/fetchira,12,16971,2026-06-28,apache-2.0,80,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,AgentAirlift/AgentAirlift,12,651,2026-05-30,mit,14,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,modu-ai/moai-studio,12,19871,2026-04-21,noassertion,294,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,vladkens/cctrail,12,971,2026-08-02,mit,20,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,xingkaixin/codesesh,12,18107,2026-04-15,mit,206,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,karamage/cc-harness-studio,12,12276,2026-11-27,mit,23,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,franzos/tku,12,590,2026-02-19,gpl-3.0,51,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,mihaidaniel34/grounds,12,5046,2026-10-10,apache-2.0,84,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,hashgraph-online/hol-cigar,11,21171,2026-07-15,apache-2.0,461,mcp,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,fotoetienne/gru,11,6380,2025-12-01,apache-2.0,72,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,wakaka6/claude-code-relay,11,940,2025-12-03,mit,56,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,0xjunha/darc,11,2506,2026-03-31,mit,121,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,DeevsDeevs/wagner,11,658,2026-01-04,mit,80,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ccherrad/git-semantic,11,2260,2026-03-30,none,12,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,nicosuave/agentexport,11,390,2026-01-02,mit,18,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ronitgupta138/Rev-Core,11,275,2026-10-13,mit,63,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,asermax/seemux,11,4375,2026-03-15,none,34,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,aymericbeaumet/bonsai,11,1154,2026-08-26,mit,53,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,lyr1cs/rein,11,9439,2026-03-24,noassertion,202,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,david-engelmann/maidan,11,49866,2026-05-21,mit,1477,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,treeleaves30760/all-code,11,14881,2026-08-26,mit,95,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,moritzWa/BetterAgentView,11,29538,2026-10-01,mit,122,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ronitgupta138/Local-Jev,11,251,2026-10-10,mit,37,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Waterkyuu/theoria,11,4682,2026-08-08,none,92,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,yashagldit/PocketShell,11,2290,2026-05-10,noassertion,53,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,YeautyYE/claude-cursor-proxy,11,5047,2026-07-20,mit,127,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,TheSquake/epycell,11,11427,2026-06-03,gpl-3.0,7,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,johnkozaris/jko-claude-plugins,11,1253,2026-03-16,mit,8,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,TennnisAI/Agency,11,26211,2026-09-06,apache-2.0,111,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,kbarendrecht/orchestrator,11,35181,2026-08-14,agpl-3.0,102,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,second-state/vibetty,11,13887,2026-03-02,none,16,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,autohandai/getzit,11,5255,2026-10-05,gpl-2.0,45,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,maestro-IADE/maestro,11,6004,2026-10-29,noassertion,40,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,icedracon/AIDrive,11,1832,2026-11-26,apache-2.0,48,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,oliver-kriska/prmarmot,10,18055,2026-07-24,mit,87,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,rraahh133/Worse,10,9197,2026-11-14,apache-2.0,843,,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,connectchiragg/aether,10,1514,2026-05-03,mit,19,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,tribal-memory/tribal,10,8058,2026-02-11,none,28,claude,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,yq04/Claude-Local,10,13877,2026-10-19,mit,104,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,emrehangorgec/quietbrowser,10,2113,2026-11-22,mit,10,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,vzwjustin/advisor,10,5524,2026-04-13,mit,37,claude|cursor,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,madisonrickert/zoho-books-cli,10,562,2026-04-15,mit,28,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,VictorAgahi/mesh-mcp,10,4549,2026-09-20,apache-2.0,120,claude|mcp,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,crestai-labs/feld,10,5934,2026-10-14,apache-2.0,220,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,milletcode/milletcode,10,4315,2026-11-11,agpl-3.0,122,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,zajca/pohunek,10,32331,2026-06-20,mit,971,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Florious95/team-agent,10,44714,2026-05-17,agpl-3.0,759,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,neptaco/mcproc,10,738,2025-06-16,mit,79,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Astrenix/cc-switch-cli,10,349,2026-02-02,none,60,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,devararishivian/annorex,10,8772,2026-11-08,mit,87,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,asale-ai/anything-to-skill,10,335,2026-08-11,apache-2.0,22,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,BalianWang/busytok,10,5445,2026-06-21,apache-2.0,271,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,namzug16/forma,10,851,2026-11-01,mit,36,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Furina-he/cloudlink,10,28862,2026-10-27,mit,120,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,wnzzer/tendly,10,40341,2026-09-15,mit,170,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,collectiveai-team/botica,10,6126,2026-06-14,noassertion,590,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Cluas/moshpit,10,29455,2026-09-12,gpl-3.0,684,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,mikeangelocasono/ContextWake,10,3817,2026-09-11,apache-2.0,39,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ishizakahiroshi/many-ai-cli,10,30599,2026-05-10,mit,550,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ElirazKed/claude-code-pr-watch,10,2433,2026-10-07,mit,56,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,os-tack/ostk-cache,10,1765,2026-05-06,apache-2.0,31,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,cyl-castillo/agent-console,10,11983,2026-05-21,agpl-3.0,142,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,filipenf/via,10,1577,2026-05-03,apache-2.0,51,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,lumpinif/agents-router,10,2274,2026-05-08,none,101,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,peterxcli/ccost,10,190,2026-05-22,mit,21,,codex,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,h0ngcha0/agent-cow,10,1937,2026-04-12,mit,15,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,caomengxuan666/ferryllm,10,14275,2026-05-04,mit,28,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Arylmera/Token-Dashboard,10,4673,2026-04-26,mit,74,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,proto-commons/cc-persona,10,168,2026-03-24,mit,31,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ferrisdb/ferrisdb,10,1341,2025-05-28,apache-2.0,50,claude,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Antonlovesdnb/fishbowl,10,598,2026-04-06,mit,9,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,kuliantnt/cc-switch-simple,10,161,2026-05-18,none,11,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Yuukitake/fukidashi-mcp,10,2386,2026-09-12,apache-2.0,39,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,itsmbaqer/agents-dont-sleep,10,2920,2026-09-23,mit,16,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,IronAdamant/Chisel,10,1946,2026-03-16,mit,65,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,wcygan/ralphctl,9,767,2026-01-27,none,14,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,yuluod/AllSessions,9,8768,2026-04-22,apache-2.0,52,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,lorecampa/groove,9,5006,2026-11-09,apache-2.0,163,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,omarpr/openorchestra,9,12443,2026-07-19,gpl-3.0,200,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,yashsoni369/cc-logins,9,4061,2026-07-28,mit,37,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,SmartAppsCo/tunnelagent,9,646,2026-02-14,none,5,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,rsdlt/levi,9,14558,2026-10-16,mit,16,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,whit3rabbit/anyllm-proxy,9,6206,2026-03-25,mit,515,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,captjt/rex-inbox,9,10461,2026-11-06,mit,26,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ballast-ai/token-station,9,33441,2026-08-13,apache-2.0,156,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,kawarimidoll/guard-and-guide,9,501,2026-03-12,mit,8,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,heshengtao/ai-daw,9,35147,2026-10-17,apache-2.0,252,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,rainj2013/luna-mux,9,19535,2026-08-16,mit,56,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,roviix/nexus,9,12218,2026-09-09,mit,302,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,jaddd14/gitcode-agent,9,1495,2026-11-07,mit,171,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,luizinhoh2o1/ntk,9,10053,2026-04-11,mit,44,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,mdovhopo/yourharness,9,29218,2026-10-18,none,148,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,PaulRBerg/ai-notify,9,759,2025-11-22,mit,16,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,mqhe2007/chunsun,9,1796,2026-07-08,mit,123,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,TheBlitzschnell/cargo-atlas,9,271,2026-09-25,apache-2.0,43,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,jedarden/MANA,9,30915,2025-12-05,mit,57,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,IOServicesLabs/indexio,9,1929,2026-09-15,apache-2.0,64,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,dravr-ai/dravr-embacle,9,2600,2026-02-26,noassertion,162,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,paperfoot/ritalin-cli,9,809,2026-04-11,mit,27,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,modelstat/modelstat,9,8912,2026-06-23,noassertion,166,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,rockythink/limitdeck,9,3906,2026-09-01,mit,23,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,rishadbaniya/justless,9,8020,2026-11-18,apache-2.0,156,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,huangy7/seshbuddy,9,3766,2026-09-19,mit,114,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,westonplatter/aps,9,517,2026-01-15,bsd-3-clause,20,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,yottayoshida/omamori,9,4834,2026-03-13,apache-2.0,53,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,romeromarcelo/jev-retrieval,9,329,2026-09-23,apache-2.0,19,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,nullablevariant/rust-mcp-core,9,480,2026-02-27,mit,201,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ChrAlpha/agy-tools-rust,9,210,2026-01-07,noassertion,76,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Bendzae/showrunner,9,2938,2026-03-09,mit,15,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,bitomule/musts,9,5145,2026-05-13,apache-2.0,71,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,leofmarciano/agentctl,9,414,2026-07-12,mit,61,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,smith-network-solutions/threadknot,9,27158,2026-08-09,apache-2.0,88,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,gageml/gage,9,8966,2026-05-27,apache-2.0,359,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,glyphtrail/glyphtrail,9,2296,2026-05-28,eupl-1.2,100,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,botzrDev/dreamd,9,6029,2026-05-08,apache-2.0,197,claude|cursor,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,PunkGo/punkgo-jack,8,6785,2026-03-08,mit,39,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,byAbas/archgram,8,4717,2026-09-28,mit,65,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ocopus-labs/ReUI,8,6831,2026-10-29,apache-2.0,400,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Escoto/RustifyMyClaw,8,3527,2026-04-05,apache-2.0,47,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,chocodev11/see-the-arrow,8,3663,2026-10-12,noassertion,55,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,elim-io/exodus,8,3267,2026-10-11,apache-2.0,45,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,oxygenframe/oxframe-sdk,8,8332,2026-10-19,apache-2.0,195,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,actual-software/actual-cli,8,16908,2026-02-15,mit,241,claude|copilot|cursor,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,nazliander/hooktop,8,5310,2026-11-02,apache-2.0,31,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,daniel-farina/godterm,8,15830,2026-10-07,mit,374,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,pranav7/domux,8,38854,2026-05-19,apache-2.0,199,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,rasonyang/oh-my-code,8,112,2026-04-05,apache-2.0,27,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,baedonguri/aiwitch,8,174,2026-05-04,mit,23,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,kahramanemir/Vallum,8,4209,2026-05-19,apache-2.0,107,,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,penvhq/penvhq,8,3798,2026-07-16,mit,164,claude,claude,0,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,shortcuts/radin,8,3649,2026-07-20,mit,113,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,alex09x/prod-code,8,19401,2026-09-19,apache-2.0,2572,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,martinappberg/chimaera,8,29447,2026-07-07,agpl-3.0,285,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,attila/lore,8,2038,2026-03-24,apache-2.0,45,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,zeno528/Agmux,8,21538,2026-08-15,mit,48,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,DhivakaranRavi/kiteguard,8,2315,2026-03-28,mit,39,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,amenocturne/clamor,8,38682,2026-03-12,mit,31,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,niclaslindstedt/zag,8,3386,2026-04-02,mit,233,claude|copilot|cursor|windsurf,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,PrashnaLabs/aether,8,6414,2026-11-06,mit,682,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,dirtydishes/gh-forgejo-shim,8,5874,2026-05-31,mit,129,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,finmoor/kuai,8,30652,2026-11-12,gpl-3.0,189,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,asta-nguyen/goko,8,6792,2026-11-04,apache-2.0,213,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,siddhjagani/guise,8,829,2026-07-15,none,8,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,d4rkNinja/infynon-cli,8,15334,2026-03-26,mit,209,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,diemoeve/forgeterm,8,550,2026-04-07,apache-2.0,31,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,quvyta/code,8,15690,2026-07-20,mit,206,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,yanokamay-org/maiestro,8,2990,2026-05-27,mit,46,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,lxhyl/mijia-skill,8,85,2026-10-23,mit,7,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,hitSlop/Diffy,8,9296,2026-10-13,mit,304,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ceorkm/tersh,8,2967,2026-06-02,agpl-3.0,75,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,NodeSpaceAI/nodespace-core,8,37721,2025-08-04,noassertion,508,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,pcangemi/ccorbit,8,6376,2026-10-17,apache-2.0,17,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ArzelaAscoIi/orbit,8,10417,2026-10-17,apache-2.0,78,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,yamamoto7/mobicat,8,7028,2026-11-08,apache-2.0,38,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,cdeust/ai-architect-mcp-codebase,8,10963,2026-04-12,mit,633,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,alfredosdpiii/loki,8,6065,2026-09-20,noassertion,53,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,sealwire/sealwire,8,36921,2026-03-20,noassertion,216,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,miko-misa/herdr-portfwd,8,413,2026-08-09,mit,19,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,cebersaban44-rgb/keymotion,8,30333,2026-11-10,apache-2.0,138,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,modula-sh/modula,7,2860,2026-08-16,noassertion,276,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ngvoicu/kluris,7,8337,2026-04-01,mit,233,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,BrosnanYuen/openmcpgdb,7,10811,2026-04-04,gpl-3.0,11,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,eve0415/cella,7,4689,2026-03-22,gpl-3.0,384,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,saifulapm/amx,7,7155,2026-08-06,apache-2.0,129,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,inerthel-agi/claude-rpc,7,1153,2026-03-18,mit,19,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,jhlee0409/proc-janitor,7,562,2026-02-05,mit,16,claude,Copilot,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,hitSlop/slurp,7,18210,2026-10-22,mit,468,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,y0av/giverny,7,1610,2026-07-29,apache-2.0,79,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,tom-ha/ccbox,7,850,2026-05-26,noassertion,78,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,sumit007-ui/Antigravity-Engineering-Kit-AEK-,7,2278,2026-11-06,noassertion,197,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,PeterKnego/roost,7,9344,2026-08-16,apache-2.0,85,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,barath-dev/paddock,7,15748,2026-11-11,mit,29,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,yinnho/model-router,7,21254,2026-05-24,none,13,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Lokaltog/nyne,7,11143,2026-03-05,mit,455,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,run-vibes/vibes,7,7615,2025-12-24,mit,309,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Isa1asN/beckon,7,3761,2026-08-25,apache-2.0,46,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,rodpru/orchard,7,1174,2026-10-21,mit,12,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,up1512001/conductor-hats,7,870,2026-08-19,mit,92,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,sotayamashita/claude-code-statusline,7,401,2025-08-18,mit,34,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,diamondrill/zotron,7,6026,2026-04-10,agpl-3.0,42,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,anshul-garg27/claude-picker,7,40431,2026-04-16,mit,103,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,vibe-plus/vibe-plus,7,3158,2026-05-15,noassertion,98,claude,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,shakedaskayo/ciab,7,14202,2026-03-14,mit,141,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,fyko/claudehud,7,943,2026-04-15,mit,30,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,MertSoylu/noble,7,3631,2026-09-24,mit,131,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,ExpediaGroup/mockql-rs,7,6373,2026-05-08,apache-2.0,45,,Copilot,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,joaquinbejar/ai-crew-sync,7,3533,2026-07-31,mit,53,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,JoakimCarlsson/pandemonium,7,14050,2026-09-20,mit,596,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,HTMLGuyLLC/NoActually,7,4390,2026-10-28,mit,80,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,nikita-voronoy/arbor,7,898,2026-04-12,mit,24,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,claude-genasis/genasis,7,8077,2026-05-04,mit,171,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,cc-console/cchub-cloud,7,597,2026-06-07,mit,21,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,noahnawara/rucksack,7,1956,2026-07-24,mit,27,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ryanduguid/australian-accounting,7,31075,2026-08-21,agpl-3.0,871,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,NekroAI/qantrip,7,18325,2026-10-17,gpl-3.0,72,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,siddhjagani/meld,7,406,2026-07-07,none,22,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,anomius/nerv-magi,7,20979,2026-10-13,mit,52,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,october-dev/october-lantern,7,9065,2026-09-24,apache-2.0,126,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,meetdino/dino,7,8272,2026-09-29,mit,165,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,jamesblackwell/falcondeck,7,36855,2026-03-16,mit,237,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,zfyre/reach,7,394,2025-02-09,none,52,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,vonzelle-vzt/vzt-flow,7,6004,2026-07-08,mit,55,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,getappz/agentflare,7,10373,2026-07-05,apache-2.0,841,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,bunhine0452/Ocul-PM,7,46363,2026-05-19,mit,322,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Dark-Roast-Cyber/telltale,7,21141,2026-05-18,apache-2.0,716,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,yusukeshib/babysit,7,1561,2026-04-29,mit,15,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,taniwhaai/arai,7,3676,2026-04-13,apache-2.0,77,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,omidiyanto/crustoxy,7,467,2026-04-18,mit,31,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Abhash-Chakraborty/inyon,7,30479,2026-10-10,mit,451,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,visible/sombre,7,1633,2026-11-10,mit,75,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,carryover-dev/carryover,7,4172,2026-04-25,apache-2.0,44,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Thedeergod666/Musage,7,21208,2026-06-05,mit,39,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,itrootvm/vsc_relay,7,778,2026-07-03,mit,98,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,martint/maudebox,7,314,2026-04-29,none,22,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ajaxdude/brainrouter,7,2826,2026-04-18,none,109,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,grith-ai/grith,7,26033,2026-05-07,mpl-2.0,315,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,GuthL/KeyClaw,6,536,2026-03-05,mit,58,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,amone-labs/porch,6,11653,2026-10-08,apache-2.0,35,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,neul-labs/brat,6,599,2026-01-14,mit,118,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,sheng-tse/argonauts-code,6,41087,2026-10-23,apache-2.0,2285,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,glasscode-ide/glasscode,6,23531,2026-11-15,apache-2.0,584,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,saatvik333/hba,6,712,2026-11-02,apache-2.0,56,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,wattetheria/wattetheria,6,6495,2026-02-06,agpl-3.0,359,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,Dylanwooo/pixelbeat,6,2247,2026-03-24,mit,15,,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,sina-parsania/CodeGraph,6,821,2026-06-28,apache-2.0,38,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ghillb/swarmux,6,1174,2026-03-06,mit,27,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ibrahimkobeissy/harneo,6,35135,2026-10-17,mit,220,claude|mcp,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,daniel-sc/contextveil,6,751,2026-08-16,apache-2.0,56,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,edivanteixeira/stuntman,6,17536,2026-11-14,apache-2.0,250,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Sergey-Chernyshev/jarvis,6,30235,2026-06-22,mit,215,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,chteau/tokenforge,6,4640,2026-10-08,mit,98,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,EYH0602/skillshub,6,517,2026-01-16,none,38,claude,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,SimoneDaniotti/horchestra,6,5447,2026-10-06,mit,119,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,useful-machinery/cli,6,36287,2026-07-21,apache-2.0,1086,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,DeanDiasti/clodex,6,625,2026-08-10,mit,90,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,mutgarth/automode,6,127,2026-05-09,none,16,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,xevrion/kennel,6,30654,2026-10-16,mit,269,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,viewtools-app/atkusage,6,2079,2026-11-13,mit,24,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,agentmemoir/clio,6,15152,2026-09-22,apache-2.0,2264,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,winoooops/herdr-agent-watcher,6,2280,2026-08-15,noassertion,134,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,dinglebear-ai/runifi,6,648,2026-05-13,agpl-3.0,54,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,heAdz0r/hzr,6,25954,2026-07-31,apache-2.0,332,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,GuiBibeau/solos-swarm,6,11085,2026-10-11,apache-2.0,291,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,joordih/krad-ade,6,18002,2026-10-29,apache-2.0,1438,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,oliverzdev/Tsuba,6,15093,2026-10-27,apache-2.0,35,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,gudjon/bay,6,9897,2026-10-18,mit,868,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,y4Nkk/agent-switchboard,6,46100,2026-08-26,mit,940,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,aegntic/cognitive-os,6,959,2026-06-25,noassertion,11,claude|cursor,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,hung-phan/pmtui,6,3930,2026-10-08,mit,379,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,simota/Noa,6,47905,2026-07-01,mit,1083,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ultron-hq/openhud,6,12139,2026-11-26,noassertion,28,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Alireza29675/schedx,6,915,2026-03-10,mit,82,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Blue-B/memnest,6,22113,2026-06-14,mit,28,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,davo20019/aidaemon,6,29959,2026-02-01,mit,1316,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,orkono/lecend,6,229,2026-11-24,apache-2.0,20,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,vian0001/CLIarity,6,289,2026-08-06,mit,28,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,okhsunrog/claude-proxy-rs,6,4173,2026-02-02,none,60,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Reachpad/reachpad-cli,6,765,2026-08-12,none,39,,claude,0,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,TheyCallMeJuzou/reframe,6,4766,2026-10-24,mit,127,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,polyhook/polyhook,6,1159,2026-06-01,mit,31,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Farukes/TokenJar,6,2116,2026-09-23,noassertion,30,claude|cursor|windsurf,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,clemens33/ae,6,34403,2026-02-14,mit,1224,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,x0c/subswap,6,3350,2026-05-28,mit,103,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,crafter-station/hoja,6,5189,2026-11-29,mit,34,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,os-tack/ostk-recall,6,2851,2026-04-17,apache-2.0,155,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,co-pine/multi-agent-manager,6,5573,2026-08-18,none,12,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,byte5ai/aiui,6,17653,2026-04-23,mit,20,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,The-Swarm-Corporation/swarms-code,6,113,2026-10-13,apache-2.0,15,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,RyanKung/rotom,6,2222,2026-04-27,lgpl-3.0,84,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,clay-good/proxilion-mcp,6,821,2025-11-19,mit,54,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,PetukhovArt/stratum,6,7708,2026-05-18,mit,221,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,0xyg3n/Daedalus,6,16059,2026-10-14,apache-2.0,182,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,mtsu-dev/fastpick,6,313,2026-07-28,mit,12,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,thrulinehq/thruline,6,23054,2026-09-25,noassertion,1055,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,natanloterio/LiveFolders,6,3002,2026-05-18,apache-2.0,40,claude,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,devinbarry/longline,6,1323,2026-01-30,mit,94,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,dimpagk92/cellar,6,4860,2026-04-20,apache-2.0,363,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,bateri/bateri,6,30643,2026-09-10,gpl-3.0,451,,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,satelerd/fainder,6,4712,2026-05-03,mit,10,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ai4curation/ai-blame,6,11957,2025-12-22,bsd-3-clause,31,claude|copilot|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,lorem-dev/skillkeeper,6,8887,2026-07-02,apache-2.0,152,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,nodus-rs/nodus,6,1829,2026-03-16,apache-2.0,76,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,kontext-security/sandy,6,2369,2026-08-21,mit,69,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,lightconsen/kiwano,6,39084,2026-09-07,gpl-3.0,325,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,muxara/muxara,6,13205,2026-03-30,mit,11,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,h1994st/rllvm,6,10879,2022-07-22,apache-2.0,77,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,mastepanoski/ce-ai,6,5723,2026-08-20,mit,178,claude|copilot,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,rover-001/heald,6,3079,2026-08-09,mit,23,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,mihaicristianfarcas/asides,6,13307,2026-10-15,apache-2.0,229,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,alztrk/openchat,6,34353,2026-09-24,mit,291,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,InnerWarden/inner-warden,6,23833,2026-07-23,apache-2.0,404,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Ethanzyc/cc-view,6,13993,2026-08-04,mit,19,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Murzav/appshots-mcp,6,178,2026-03-25,noassertion,39,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ashafizullah/klikpaper,6,7891,2026-10-25,mit,28,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,bhensley5/orcashell,6,10728,2026-03-15,apache-2.0,138,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,EkuboProtocol/wallet,6,33870,2026-08-03,noassertion,197,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,justinchiasson/herdr-nudge,6,8462,2026-09-19,mit,40,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,betrayzl/windows-computer-use-mcp,6,946,2026-04-22,mit,8,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,SergeyMalych/plonix,6,30842,2026-10-03,apache-2.0,129,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,EXboys/agent-doctor,6,10176,2026-05-27,mit,348,cursor,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,RRAlex/svolder,6,29193,2026-10-13,gpl-3.0,1081,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,epicsagas/Episteme,6,41292,2026-05-04,apache-2.0,89,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ATNexusLab/tightship,6,1760,2026-10-14,mit,91,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,MyrikLD/GeekMagic-Clawdmeter,6,2096,2026-05-15,none,9,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,huangbogeng/cc-switch-ui,6,1689,2026-04-28,mit,115,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,duowaveai/duowave,6,33789,2026-11-09,apache-2.0,800,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,BMC-INC/Iron-mem,6,6666,2026-03-20,apache-2.0,56,claude|mcp,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,soulsteads/soulsteads-agent-messaging,6,1385,2026-10-14,apache-2.0,176,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,hushctl/hush,6,8022,2026-04-08,mit,19,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,asale-ai/seo-geo-skill,6,840,2026-08-12,noassertion,30,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,DheerG/agent-chat,6,3652,2026-03-07,mit,12,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,danihrndzld/KOBridge,6,2238,2026-10-12,noassertion,14,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,uwuclxdy/claudix,6,2899,2026-04-28,apache-2.0,85,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,orkvacy/floatingbar,6,2792,2026-10-25,mit,26,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,overfocus/rigswig,6,4599,2026-11-05,apache-2.0,74,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,harrychih/hiShare,6,611,2026-07-08,mit,42,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,nikuscs/lauyer,6,276,2026-03-21,noassertion,29,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,jondot/clue,5,115,2026-02-17,none,19,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,narumiruna/aru,5,995,2026-07-30,mit,106,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,sorrellabs/brgr,5,7990,2026-09-13,mit,143,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,iamalvisng/sieve,5,6134,2026-10-05,apache-2.0,227,claude|copilot|cursor|mcp|windsurf,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,fliaping/cranibox,5,17155,2026-03-10,apache-2.0,305,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,drip-cli/drip,5,668,2026-05-07,apache-2.0,74,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,maosuarez/CryptEnv,5,5986,2026-04-25,mit,87,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,crenshawdev/terminus,5,7589,2026-08-25,mit,176,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Cairn-Foundry/atlas,5,890,2026-11-26,agpl-3.0,62,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,jacek4yang/cline-proxy,5,3493,2026-09-03,none,36,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,blossomstack/horsie,5,12220,2026-07-12,apache-2.0,345,claude,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,evepupil/ccsm,5,1711,2026-07-27,none,14,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,utensils/claudex,5,2652,2026-04-18,mit,65,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,air-gapped/lessence,5,10063,2026-04-01,mit,120,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,brkmustu/clrinf,5,1626,2026-08-24,apache-2.0,259,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,agungprasastia/toksave,5,3522,2026-06-30,mit,79,claude,Copilot,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,aanari/muxboard,5,1355,2026-05-28,apache-2.0,28,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,vodhash/kraal,5,8583,2026-10-11,apache-2.0,227,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Thomas-l-1/agentleaks,5,57,2026-08-17,mit,8,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,fatmo666/Caushell,5,11389,2026-07-30,apache-2.0,941,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Lewin671/rawsmith,5,8014,2026-10-13,apache-2.0,37,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,sundegan/harness-lens,5,12844,2026-06-22,none,67,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,amittamari/hop,5,5359,2026-06-04,mit,53,claude|cursor,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ij5a/subrosa,5,1743,2026-06-11,mit,32,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ParsaVictor/code-context-engine,5,3356,2026-09-09,mit,274,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,StrangeDaysTech/straymark,5,20602,2026-03-01,noassertion,169,claude,,0,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Plaintext-Gmbh/projectmind,5,6409,2026-04-28,mpl-2.0,61,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,821869798/aitoolplus,5,35342,2026-09-21,noassertion,113,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,CatiesGames/catclaw,5,2477,2026-03-16,mit,73,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,mathewclarkau/mattyx,5,2309,2026-07-07,noassertion,101,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Mazp17/nodal-agentos,5,4727,2026-09-24,mit,213,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,CognizTech/stateroot,5,25154,2026-08-10,apache-2.0,190,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,maxgfr/conforme,5,1719,2026-04-13,mit,39,claude|cline_roo|copilot|cursor,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ynjmxn/gengchou,5,4596,2026-07-10,mit,34,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,klNuno/fast-mcp-ssh,5,768,2026-05-02,mit,28,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,flav-code/asterism,5,2391,2026-11-08,mit,36,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,mariojcr/mnemo,5,1113,2026-10-14,apache-2.0,33,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,night-porter/nightporter,5,1161,2026-11-06,apache-2.0,37,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,nworks3d/THOR-for-claude-code,5,9625,2026-07-08,gpl-3.0,349,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,kevintheo-ai/lookout,5,4808,2026-10-07,mit,68,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,sanagnos/taskman,5,7791,2026-10-11,apache-2.0,135,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,AkashPriyadarshii/jev-scout,5,66,2026-09-18,mit,8,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,agent-sync-sh/agent-sync,5,1308,2026-08-13,mit,44,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,Electron-libre/cardinal,5,5140,2026-10-24,mit,209,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,LJS1124/shiyi-desktop,5,23453,2026-10-12,none,34,,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,OthmanAdi/kickbacks-kit,5,532,2026-06-11,mit,29,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,KotalaKishanReddy/shrinkgate,5,372,2026-11-17,apache-2.0,24,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,ivkan/splitlane,5,37335,2026-09-20,gpl-3.0,422,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,klivak/claude-meter,5,10188,2026-02-25,mit,63,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,jedarden/claude-print,5,8259,2026-06-07,apache-2.0,101,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,areguig/petit-poucet,5,1698,2026-09-24,apache-2.0,72,claude|cursor,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,Tz-dev0/orberus,5,3583,2026-11-26,mit,47,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,komar0005/code-contex,5,853,2026-07-16,mit,24,,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,yldrmzffr/humon,5,4072,2026-10-11,mit,50,,,0,0,0,query-only,topic:claude-code language:rust stars:1..50
+rust,EL4CTEO/discord-mcp,5,712,2026-02-20,mit,30,,claude,1,1,1,bot,topic:claude-code language:rust stars:1..50
+rust,CyberTianzun/Gateterm,5,13180,2026-08-17,mit,426,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,nx01-600/claudeTalk,5,12549,2026-09-21,mit,49,claude|mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,aloundoye/codingbuddy,5,5078,2026-02-17,mit,235,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,ultrafastmov/ultrafast,5,5381,2026-11-21,apache-2.0,140,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,tollens-ai/quality-assistant-prototype-03,5,13066,2026-02-01,apache-2.0,245,mcp,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,sestinj/threader,5,2223,2026-02-01,apache-2.0,29,claude|continue,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,abaye123/otzar-mcp,5,109,2026-11-03,none,8,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,Thevi99/tapin,5,1387,2026-10-13,mit,49,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+rust,identra-dev/identra,5,1395,2026-07-16,apache-2.0,29,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,JoasASantos/muster-mcp,5,67,2026-06-13,none,18,,,1,1,0,readme,topic:claude-code language:rust stars:1..50
+rust,erango/t1k,5,15292,2026-11-06,mit,231,claude,,1,1,1,artifact,topic:claude-code language:rust stars:1..50
+java,majedphotos/noor-tv,43,2580,2026-11-06,noassertion,6,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,itwanger/PaiSwitch,35,1101,2026-02-12,none,86,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,Desko77/ai-edt,31,20880,2026-08-04,agpl-3.0,1564,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,Crawler757/treadmill-home,29,2018,2026-11-01,mit,8,,,0,0,0,query-only,topic:claude-code language:java stars:1..50
+java,PIsberg/vibetags,26,32341,2026-04-03,mit,868,aider|claude|cline_roo|continue|copilot|cursor|windsurf,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,sunmh207/entire-dashboard,26,1936,2026-03-08,mit,114,claude|cursor,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,Emenowicz/sap-commerce-skill,21,166,2026-02-11,mit,25,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,Schr0d/Archon,21,750,2026-04-02,mit,128,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,cookie250825/mvp-claude-code,21,475,2026-05-22,mit,31,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,emilianbold/claude-code-netbeans,20,113,2025-09-03,isc,30,,claude,1,1,1,bot,topic:claude-code language:java stars:1..50
+java,Cheggin/minecraft-use,19,6915,2026-04-11,gpl-3.0,50,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,gurudin/anycoding,19,2520,2026-04-17,apache-2.0,20,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,riazosama/headunit-carplay,19,329,2026-10-27,mit,41,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,nbplugins/NetbeansPluginClaudeCodeGui,18,4565,2026-03-18,noassertion,193,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,stacktale/stacktale,17,3795,2026-07-09,apache-2.0,129,mcp,,0,1,1,artifact,topic:claude-code language:java stars:1..50
+java,arrayadd/learn_claude_code_by_java,16,211,2026-03-22,mit,15,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,LgoLgo/lancode,15,207,2026-04-03,noassertion,18,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,dhakal-bibek/yentra,15,5375,2026-05-24,mit,21,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,diaozxin007/jooj,14,2381,2026-06-25,wtfpl,432,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,sudoitir/claudecode4j,12,377,2026-01-07,mit,210,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,poppycoderr/domain-driven-kit,12,9513,2025-01-09,apache-2.0,678,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,dangtrivan15/choruskube,11,8290,2026-06-27,agpl-3.0,792,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,chapmanjw/minecraft-java-fabric-mcp-server,11,3145,2026-05-20,mit,201,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,LightningReflex/mcclaude,11,192,2026-05-06,mit,10,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,adamw7/tools,11,7066,2022-12-20,mit,554,claude,claude,1,1,1,bot,topic:claude-code language:java stars:1..50
+java,hqkh4nh/dejared-mcp,11,171,2026-04-02,mit,24,mcp,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,chrisjq/AICoderNetBeansPlugin,11,6928,2026-06-25,mit,1366,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,ashfaqhaq/widgetv,11,3215,2026-10-21,mit,15,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,RicardoRB/ward-ai,10,23092,2026-10-08,apache-2.0,7888,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,krpkbhdn/astrolabe-studio,10,11139,2026-10-24,apache-2.0,1001,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,Taocrypt/magpie-android,9,284,2026-11-04,mit,18,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,ousatov-ua/memgraph-ingester,9,3389,2026-04-19,mit,193,,,0,0,0,query-only,topic:claude-code language:java stars:1..50
+java,Damien-llado/snapkey-mapper,9,8833,2026-10-20,mit,25,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,adilabbuthalha/tv-home,9,9734,2026-11-24,mit,14,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,nanotaboada/java.samples.spring.boot,8,1479,2021-06-20,mit,13,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,CRV96/jobwarden,7,30036,2026-09-24,mit,804,claude,,0,1,1,artifact,topic:claude-code language:java stars:1..50
+java,gaterook/gaterook,7,25426,2026-10-26,apache-2.0,2379,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,PIsberg/skill3,6,691,2026-06-22,apache-2.0,95,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,softcane/hamza,5,2453,2026-07-28,apache-2.0,226,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,aconeshana/claude-code-java,4,33837,2026-08-31,noassertion,3107,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,yao-beyond/ai-factory,4,1576,2026-05-03,apache-2.0,69,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,Dongran-wzr/DongranCli,4,2584,2026-04-30,none,141,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,javatarz/credit-card-lending,4,499,2025-12-01,mit,57,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,BaixuanZhu/skills,4,2253,2026-08-02,mit,93,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,bmob/agent-skills,4,2505,2026-05-27,mit,135,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,TOKENPHAGE/tokenphage-api,4,637,2026-06-13,none,174,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,Saktawdi/OpenWorktree,3,15739,2026-09-03,apache-2.0,376,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,nanolaba/nanolog,3,5363,2024-04-02,apache-2.0,144,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,PRODHOSH/fuji-home,3,22730,2026-11-21,noassertion,15,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,igorolv/jdbc-mcp-server,3,2572,2026-04-15,apache-2.0,318,,claude,1,1,1,bot,topic:claude-code language:java stars:1..50
+java,kogn-io/arknet,3,15381,2026-07-22,apache-2.0,864,claude|mcp,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,ylw-a/java-debug-mcp,3,7944,2026-07-06,mit,33,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,VRdigitals/jarvis-android-tv-launcher,3,39923,2026-10-21,mit,9,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,andrearitossa/recursive-human-intelligence,3,13966,2026-11-02,apache-2.0,33,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,haobv/B-SolveToWatch,3,1489,2026-11-06,noassertion,8,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,Den-Sec/burp-mcp,3,159,2026-04-15,mit,38,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,sway-agency/tv,3,32834,2026-10-24,noassertion,19,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,bdarwin/logsift,3,24064,2026-10-21,mit,444,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,Dr-Zaid/android-tv-apple-style,3,1466,2026-11-01,mit,33,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,Void3110/spring-boot-starter-opa-abac,3,8381,2026-03-29,apache-2.0,466,claude,,0,1,1,artifact,topic:claude-code language:java stars:1..50
+java,Habitat-Thinking/hands-on-agent-development,2,622,2026-06-24,apache-2.0,35,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,MilczekT1/Corral,2,1639,2026-07-23,mit,778,claude,,0,1,1,artifact,topic:claude-code language:java stars:1..50
+java,elchibek5/leetcode-patterns-java,2,737,2025-07-20,mit,278,claude,,0,1,1,artifact,topic:claude-code language:java stars:1..50
+java,gitRasheed/metis-skill,2,310,2026-04-23,mit,60,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,GulDmitry/jagt,2,23692,2026-07-25,apache-2.0,2879,claude|mcp,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,hackersandwizards/factory-workshop-excercises,2,297,2026-05-24,mit,14,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,leofang2007-maker/prompt-audit,2,731,2026-07-16,apache-2.0,48,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,ungerts/adr-instructions-maven-plugin,2,250,2026-09-06,apache-2.0,51,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,mezotv/agentcraft,2,131,2026-10-25,mit,46,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,pisanvs/mc-cc,2,2458,2026-07-09,mit,35,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,dkflfkd53/vita,2,702,2026-10-28,mit,89,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,kiryl-volkau/spring-resilience-atlas,2,1547,2026-10-22,apache-2.0,232,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,moondayli/glass-tv-home,2,59,2026-10-20,mit,11,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,IvI2511/pentaho-mcp,2,19941,2026-10-20,mit,434,mcp,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,rafapeixer/java-skills,2,687,2026-10-19,mit,258,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,D4lD4r/inubit-mcp-server,2,7454,2026-10-05,apache-2.0,1495,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,spmisha134/agentinsight,1,3655,2026-06-06,noassertion,312,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,0xdravyn/departures,1,2895,2026-11-01,mit,17,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,notmarkopadjen/muxway-midp,1,3548,2026-10-23,apache-2.0,20,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,harbefas/agent-code-buddy,1,71,2026-05-09,gpl-3.0,6,,,0,0,0,query-only,topic:claude-code language:java stars:1..50
+java,theabhishekrishnan-star/ai-tabs,1,3235,2025-10-23,none,5,,,0,0,0,query-only,topic:claude-code language:java stars:1..50
+java,6pofx/benxin,1,831,2026-09-23,mit,193,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,sanchit0212s/steroid-tv,1,4946,2026-10-26,mit,15,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,kronflux/TetraMCP,1,869,2026-03-21,apache-2.0,119,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,RodolGiaco/pipeline-orchestrated,1,1123,2026-09-04,mit,16,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,SuryaThakur999/CouchMode,1,3686,2026-10-20,noassertion,17,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,dongsenlin/android-use,1,643,2026-10-14,mit,5,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,artogahr/herdroid,1,400,2026-09-25,apache-2.0,20,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,LangYa466/jimmer-skills,1,417,2026-10-20,mit,65,,claude,1,1,1,bot,topic:claude-code language:java stars:1..50
+java,tauasa/faux-person-web,1,190,2026-11-23,mit,26,,,0,0,0,query-only,topic:claude-code language:java stars:1..50
+java,Vasav001/spring-ecommerce-microservices,1,2560,2026-09-07,none,199,,,0,0,0,query-only,topic:claude-code language:java stars:1..50
+java,sartoriadelcodice/claude-monitor,1,1834,2026-11-11,mit,54,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,igorolv/sonar-mcp-server,1,477,2026-05-18,mit,111,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,plm316703-lang/nuada-airgetlam,1,5626,2026-10-27,none,80,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,jaeleeps/gof-patterns,1,107,2026-10-03,mit,30,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,tillkuhn/mapstash,1,849,2026-02-18,none,11,claude,,0,1,1,artifact,topic:claude-code language:java stars:1..50
+java,HK-hub/OpenCoding,1,5486,2026-09-15,mit,123,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,JohnnyChe/lazy-bird,1,2235,2017-01-04,none,25,,,0,0,0,query-only,topic:claude-code language:java stars:1..50
+java,insjang/eclipse-modern-terminal,1,14353,2026-10-21,epl-2.0,273,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,tanmaypatil/csv-loader-aigen,1,71,2025-10-19,mit,11,claude,claude,1,1,1,bot,topic:claude-code language:java stars:1..50
+java,b1n9bna/dubbo-mcp,1,818,2026-10-30,apache-2.0,50,mcp,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,helalove0812-source/comsol-optic-mcp,1,209,2026-07-09,mit,29,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,aneveux/ccx,1,821,2026-07-06,mit,147,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,consid-germany/camunda-feel-validation-generator,1,829,2025-12-16,apache-2.0,49,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,fengyinxqy/rear-screen-status,1,599,2026-11-25,mit,13,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,RodolGiaco/gated-agent-workflow,1,749,2026-09-03,mit,68,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,franco-valenzuela/fox-launcher-tvbox,1,1238,2026-11-15,mit,6,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,skillsgateway/skillsgateway,1,28474,2026-08-14,apache-2.0,545,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,ksktechai/rag-agent-orchestrator,1,1292,2025-12-31,none,59,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,tanmaypatil/excel-templating,1,189,2025-12-05,mit,21,claude,,0,1,1,artifact,topic:claude-code language:java stars:1..50
+java,k5va/spring-cloud-workshop-spike-2,1,54,2026-09-07,none,39,claude,,0,1,1,artifact,topic:claude-code language:java stars:1..50
+java,centricconsulting/ai-coding-workshop-claude-code,1,643,2026-05-26,noassertion,25,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,Jiangxianze/spring-agent-skills,1,175,2026-08-07,apache-2.0,16,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,Pedro-AS7/c-hub,1,2647,2026-09-29,gpl-3.0,21,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,dsjiffry/HU-Launcher,1,2701,2026-11-23,mit,37,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,ParquePatricense/Claude-Use-Metter-in-Task-Bar-Android-,1,2767,2026-10-09,none,29,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,baekchangjoon/hotspot-analysis,1,933,2026-05-21,mit,116,,claude,1,1,1,bot,topic:claude-code language:java stars:1..50
+java,wangguode/zhishu-agent,1,3377,2026-11-06,mit,8,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,JairoCastanedaP/solgases-inventory-platform,1,5013,2026-09-19,none,318,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,robertgorsuch/jrs-ctl,1,4216,2026-09-10,gpl-3.0,690,claude,,0,1,1,artifact,topic:claude-code language:java stars:1..50
+java,hpigu/AIProjectDashboard,1,2514,2026-07-24,mit,136,mcp,claude,1,1,1,bot,topic:claude-code language:java stars:1..50
+java,claudes-computer/claudes-computer,1,3826,2026-11-25,mit,30,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,heydarey/TermuxPro,1,7162,2026-08-29,noassertion,291,claude,,1,1,1,artifact,topic:claude-code language:java stars:1..50
+java,lreimer/agent-launchpad,1,117,2026-10-12,mit,34,copilot,Copilot,1,1,1,bot,topic:claude-code language:java stars:1..50
+java,SegMind25/PBLOCK,1,383,2026-08-26,none,15,,claude,0,1,1,bot,topic:claude-code language:java stars:1..50
+java,raphaelDL/spring-webflux-security-jwt-2026,1,178,2026-05-26,none,14,,,1,1,0,readme,topic:claude-code language:java stars:1..50
+java,jiajunhui/MediaLoader,49,453,2016-08-28,apache-2.0,45,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,appifyhub/silly-android,41,528,2017-04-02,apache-2.0,23,,,0,0,0,query-only,topic:cursor language:java stars:1..50
+java,jenkinsci/ai-agent-plugin,20,830,2026-03-21,mit,72,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,Noorts/Toggler,19,7449,2021-01-20,mit,26,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,marwa-eltayeb/MedicinesInventory_V2,14,369,2018-03-29,none,9,,,0,0,0,query-only,topic:cursor language:java stars:1..50
+java,ate47/CursorMod,10,401,2017-10-30,gpl-3.0,47,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,me4502/wutlang,9,71,2016-10-31,mit,5,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,dingkui/dlz.comm,9,900,2026-02-03,none,61,cursor,,0,1,1,artifact,topic:cursor language:java stars:1..50
+java,jabrena/setup-cli,6,2295,2025-02-07,apache-2.0,44,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,center2055/MinecraftDeveloperMCP,6,7422,2025-11-26,none,19,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,dingkui/dlz-db,5,3059,2026-04-27,apache-2.0,349,,,0,0,0,query-only,topic:cursor language:java stars:1..50
+java,EricBallard/HumanMouse,4,530,2022-01-24,none,12,,,0,0,0,query-only,topic:cursor language:java stars:1..50
+java,chenxk/java-diag,4,10131,2026-11-07,mit,87,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,TsvetelinKostadinv/CrusadersGauntlet,3,24688,2017-10-29,gpl-3.0,53,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,HeJiguang/SpringLens,3,255,2026-04-01,noassertion,212,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,Vasysik/KeyCursor,3,539,2026-08-24,mit,16,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,Deepamgoel/InventoryApp,3,144,2018-10-21,none,8,,,0,0,0,query-only,topic:cursor language:java stars:1..50
+java,andrei-punko/client-cursor,3,5563,2020-05-28,mit,27,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,thatsabhi22/udacity-inventory-app,3,3083,2018-01-18,none,8,,,0,0,0,query-only,topic:cursor language:java stars:1..50
+java,jabrena/cursor-rules-examples,2,3218,2025-05-20,apache-2.0,72,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,jabrena/churrera-cli,2,6170,2025-10-31,apache-2.0,129,cursor,,1,1,1,artifact,topic:cursor language:java stars:1..50
+java,ideaswave/priostack,2,532,2026-09-09,mit,24,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,atengk/mcp-server-rocketmq,2,401,2026-10-04,apache-2.0,72,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,DmitryStarkin/Android,2,47547,2017-02-12,noassertion,98,,,0,0,0,query-only,topic:cursor language:java stars:1..50
+java,beastrun12j/Pets-App,1,1263,2021-06-10,noassertion,6,,,0,0,0,query-only,topic:cursor language:java stars:1..50
+java,tlcsdm/eclipse-multicursor,1,245,2025-09-27,epl-2.0,9,copilot,Copilot,1,1,1,bot,topic:cursor language:java stars:1..50
+java,JohnnyAlexandrov/MyAlbumCoin_0_2,1,138,2018-01-25,none,8,,,0,0,0,query-only,topic:cursor language:java stars:1..50
+java,530653327/exphub,1,4785,2026-05-26,mit,254,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,neordinary/cursor-openapi-agent,1,154,2025-10-12,mit,13,cursor,,1,1,1,artifact,topic:cursor language:java stars:1..50
+java,uddin-a/occupied_cursor,1,1223,2022-03-11,apache-2.0,17,,,1,1,0,readme,topic:cursor language:java stars:1..50
+java,yagnikmer/ContentProviderAndContentResolverExample,1,184,2018-07-08,none,21,,,0,0,0,query-only,topic:cursor language:java stars:1..50
+java,glenn-syj/rivals,1,771,2025-05-10,mit,93,,,1,1,0,readme,"""v0.dev"" in:readme language:java stars:1..50"
+java,Imsujit/LeaveManagementSystem,1,16271,2025-06-04,none,12,,,0,0,0,query-only,"""v0.dev"" in:readme language:java stars:1..50"
+java,matthew-ngzc/Fit-and-Fast,1,12914,2025-02-20,none,100,,,1,1,0,readme,"""v0.dev"" in:readme language:java stars:1..50"
+java,m0ravat/MasjidPro-JavaStack,1,153,2025-08-14,none,38,,,1,1,0,readme,"""v0.dev"" in:readme language:java stars:1..50"
+java,vsevolodkolmogorov/nikitung-backend,1,52,2025-06-24,none,87,,,1,1,0,readme,"""v0.dev"" in:readme language:java stars:1..50"
+java,ptgoetz/storm-hbase,18,333,2014-02-14,apache-2.0,29,,,0,0,0,query-only,"""bolt.new"" in:readme language:java stars:1..50"
+java,yiyongfei/jea,15,347,2014-12-08,apache-2.0,135,,,0,0,0,query-only,"""bolt.new"" in:readme language:java stars:1..50"
+java,strapdata/elasticsearch-hadoop,9,5314,2016-09-06,apache-2.0,436,,,0,0,0,query-only,"""bolt.new"" in:readme language:java stars:1..50"
+java,CGCL-codes/PFG-Scheduler,1,226,2021-03-24,none,50,,,0,0,0,query-only,"""bolt.new"" in:readme language:java stars:1..50"
+java,coderjingtao/ai-code-generate-platform,2,1832,2026-03-31,none,305,,,1,1,0,readme,"""bolt.new"" in:readme language:java stars:1..50"
+java,forter/storm-data-contracts,1,245,2014-08-22,apache-2.0,65,,,0,0,0,query-only,"""bolt.new"" in:readme language:java stars:1..50"
+java,haotangyuan/KnowNote,3,264,2026-05-24,none,158,,,1,1,0,readme,"""bolt.new"" in:readme language:java stars:1..50"
+java,scxwhite/elasticsearch-hadoop-spark3.0,5,7194,2020-11-19,apache-2.0,560,,,0,0,0,query-only,"""bolt.new"" in:readme language:java stars:1..50"
+java,trithagoras/threebolt,1,1131,2026-10-26,none,119,claude,,0,1,1,artifact,"""bolt.new"" in:readme language:java stars:1..50"
+java,Lewuathe/storm-jubatus,1,148,2015-02-21,noassertion,7,,,0,0,0,query-only,"""bolt.new"" in:readme language:java stars:1..50"
+java,xushjie1987/es-hadoop-v2.2.0,2,817,2016-04-08,apache-2.0,401,,,0,0,0,query-only,"""bolt.new"" in:readme language:java stars:1..50"
+java,Andygogo15/es-hadoop,1,920,2017-10-13,apache-2.0,441,,,0,0,0,query-only,"""bolt.new"" in:readme language:java stars:1..50"
+java,Dsngxddd/uxm-skyblock,1,816,2026-06-13,none,94,,,0,0,0,query-only,"""bolt.new"" in:readme language:java stars:1..50"
+java,arnhrwd/dragon,6,1579,2020-03-25,apache-2.0,200,,,0,0,0,query-only,"""bolt.new"" in:readme language:java stars:1..50"
+java,SANMUSeniors/kafka,1,68,2018-12-04,none,16,,,0,0,0,query-only,"""bolt.new"" in:readme language:java stars:1..50"
+java,guoweibo/storm-train,1,11043,2020-07-03,none,32,,,0,0,0,query-only,"""bolt.new"" in:readme language:java stars:1..50"
+java,vincentchen2026/claude-code-java,48,629,2026-04-08,none,597,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,lokeshgupta1981/OpenSource-Examples,21,8676,2021-12-12,apache-2.0,234,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,finos/legend-shared,23,1536,2020-08-12,apache-2.0,137,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,sendbird/sendbird-uikit-android,44,5102,2021-03-22,mit,262,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,quarkusio/skills,37,30883,2026-03-24,apache-2.0,575,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,opensearch-project/skills,21,1554,2023-12-12,apache-2.0,72,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,YahorNovik/sap-adt-mcp-server,15,4822,2026-02-04,none,25,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,kousen/OsqueryMcpServer,15,188,2025-06-05,mit,5,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,schhaohao/OwnCode,20,275,2026-03-27,none,75,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,apache/seatunnel-tools,45,1129,2025-08-14,none,26,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,steventa2024-lgtm/ZeroPulseTV,48,42916,2026-10-20,mit,203,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,cero-t/ccc-usage-dashboard,38,721,2026-06-09,apache-2.0,41,,claude,1,1,1,bot,"""claude code"" in:readme language:java stars:1..50"
+java,forcedotcom/d360-mcp-server,21,1080,2026-04-14,apache-2.0,368,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,AsperitasConsulting/claude-flow-modernization-workshop,3,32965,2025-11-09,mit,4456,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,fluentlc/claude-code-java,47,1398,2026-04-14,mit,43,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,wangzheng0822/mini-claude-code,11,266,2026-11-04,none,128,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,oryx-labs/SuperAgent,29,15972,2026-11-02,noassertion,853,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,stephanj/LSP4J-MCP,39,73,2026-01-05,none,9,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,apache/solr-mcp,24,3770,2025-10-17,apache-2.0,107,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,nuwax-ai/nuwax-backend,38,11345,2026-03-14,apache-2.0,3555,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,kaluchi/jdtbridge,36,3653,2026-03-08,apache-2.0,125,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,quarkiverse/quarkus-hivemq-client,7,19751,2021-03-23,apache-2.0,48,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,kousen/GeminiMcpServer,15,78,2025-09-06,mit,6,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,DerekYRC/mini-netty,33,485,2025-12-17,apache-2.0,103,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,balejosg/mcp-server-ra2-jdbc,2,138,2025-11-02,none,17,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,krishanchawla/api-testing-rest-assured-java-framework,14,73,2020-12-21,none,37,claude,,0,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,takaakit/astah-pro-mcp,25,39601,2025-10-16,none,968,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,jacobgx/AICOMSOl,37,8642,2026-06-15,mit,1810,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,themrzmaster/augurms,31,9784,2026-03-10,none,878,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,akvdevav/spring-documentation-mcp-server,2,10627,2025-11-18,noassertion,112,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,vinsguru/claude-code-java,5,19740,2026-08-10,none,136,claude|mcp,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,Spottq/OneUisland,21,397,2026-10-23,none,54,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,FgForrest/mcp-jdwp-java,36,18807,2026-04-09,mit,335,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,openrewrite/rewrite-prethink,11,436,2026-01-25,noassertion,38,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,Scandit/datacapture-android-samples,31,11659,2019-04-10,none,203,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,DataSQRL/datasqrl-examples,10,24605,2024-02-01,apache-2.0,29,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,FelipeFlohr/dbeaver-mcp,16,159,2026-02-07,mit,55,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,biyan113/ubuntu-box,23,234,2026-11-01,none,6,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,spring-ai-community/agent-bench,30,894,2025-08-25,apache-2.0,49,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,spring-ai-community/claude-agent-sdk-java-tutorial,4,86,2026-01-13,none,32,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,kienmai160598/freeTV,23,12901,2026-10-20,noassertion,116,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,Women-Coding-Community/wcc-backend,25,3909,2024-05-06,mit,476,claude|copilot|cursor,,0,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,Apitomy/apitomy-axiom,2,11682,2026-02-04,apache-2.0,561,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,dfa1/rocksdb-ffm,13,2966,2026-04-05,apache-2.0,300,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,widoriezebos/descartes-mcp,7,2741,2025-08-17,apache-2.0,309,claude|mcp,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,krnsubmundoclan-web/projetor-hy300,30,1016,2026-10-28,none,47,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,fwaeytens/burp-mcp-bridge,30,951,2025-07-27,mit,64,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,piomin/ai-generated-apps,14,161,2026-02-06,none,72,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,danvega/claude-code-start-simple,6,7302,2026-09-09,none,19,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,sniperrich/RecafMCP,40,3810,2026-02-13,none,24,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,bchapuis/brokk,1,8044,2025-02-07,gpl-3.0,80,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,InventivetalentDev/minecraft-mcp,15,122,2026-05-07,mit,15,mcp,claude,1,1,1,bot,"""claude code"" in:readme language:java stars:1..50"
+java,dynamiatools/framework,10,13341,2021-03-14,apache-2.0,1983,claude|copilot,Copilot|claude,1,1,1,bot,"""claude code"" in:readme language:java stars:1..50"
+java,p2-inc/keycloak-account-v1,19,2721,2023-08-02,none,22,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,opensolon/solon-integration,3,7239,2023-11-01,apache-2.0,582,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,kousen/agentic-commerce,10,1473,2026-08-05,none,20,claude|mcp,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,kartik-modi/halo-tv,17,13045,2026-10-25,noassertion,82,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,timosalm/spring-boot-opentelemetry-lgtm,14,112,2026-03-31,none,19,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,sylirre/ghostty-android-terminal,40,8725,2026-06-12,apache-2.0,68,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,google/merchant-api-samples,36,1720,2024-04-30,apache-2.0,140,,,0,0,0,query-only,"""claude code"" in:readme language:java stars:1..50"
+java,nzz0991999-ai/xiaomi-rear-ai-pet,16,4993,2026-11-24,mit,12,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,openMF/mcp-mifosx,32,6309,2025-03-26,mpl-2.0,268,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,gradle/gradle-org-conventions-plugin,12,945,2020-06-26,apache-2.0,25,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,abapify/openadt,7,3062,2026-05-20,apache-2.0,206,claude|copilot|cursor|mcp,Claude|Copilot,1,1,1,bot,"""claude code"" in:readme language:java stars:1..50"
+java,flipkart-incubator/varadhi,31,8041,2016-05-11,apache-2.0,557,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,covia-ai/covia,11,17437,2024-06-11,epl-2.0,891,claude|mcp,,0,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,openMF/mifos-reporting-plugin,38,5692,2020-09-30,mpl-2.0,80,,,0,0,0,query-only,"""claude code"" in:readme language:java stars:1..50"
+java,p2-inc/keycloak-idp-oauth2,12,106,2024-05-13,noassertion,9,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,DragonJAR/BurpIA,23,4725,2026-02-19,mit,196,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,fwilldev/portasplit-tracker,24,662,2026-07-02,mit,115,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,amirulmzlan/android-tv-debloat,7,2507,2026-10-21,mit,6,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,hongjinqiu/nanhu-print-java,29,279,2023-07-11,apache-2.0,92,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,domlin92/linartv-launcher-open,10,32716,2026-10-23,noassertion,33,claude,,0,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,opensolon/solon-cloud,11,6397,2024-04-25,apache-2.0,573,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,KingFalse/vector-xposed-module-skill,29,225,2026-04-30,none,7,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,softcane/agents-workbook,5,5913,2026-08-15,apache-2.0,34,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,Umutayb/pickleib,12,1292,2021-09-03,mit,81,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,SrkianFardin25/Spider-Tv-Launcher,33,11739,2026-10-21,mit,29,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,A4n9g7e2l/burp-mcp-bridge,36,69,2026-06-30,noassertion,19,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,StetsenkoInna/PetriObjModelPaint,23,3086,2018-09-23,noassertion,404,,,0,0,0,query-only,"""claude code"" in:readme language:java stars:1..50"
+java,DevLink-labs/DevLink_server,44,1306,2026-10-26,mit,337,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,opensolon/solon-flow,37,2505,2025-03-26,apache-2.0,151,,,0,0,0,query-only,"""claude code"" in:readme language:java stars:1..50"
+java,cytoscape/cytoscape-desktop-mcp,8,3225,2026-02-26,bsd-3-clause,95,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,p2-inc/phasetwo-java,16,327,2022-10-21,apache-2.0,69,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,spoofzu/jvmxray,47,2279,2020-02-10,apache-2.0,157,claude,,0,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,axonivy-market/axon-ivy-dev-skills,5,454,2026-05-19,none,16,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,melonlee/AgentREST,22,13983,2017-02-23,apache-2.0,81,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,BeiDouMS/beidou-cli,5,67,2026-05-18,mit,11,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,vogellacompany/eclipse-mcp-server,30,19706,2026-08-13,epl-2.0,457,,claude,1,1,1,bot,"""claude code"" in:readme language:java stars:1..50"
+java,keyfire/edt-bridge,30,42527,2026-06-25,apache-2.0,366,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,Safeheron/safeheron-api-sdk-java,10,337,2022-08-15,mit,189,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,COLARDYNIT/quorumtrading,24,18695,2026-08-03,agpl-3.0,1773,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,xpmatteo-tw/promotion-engine-kata,3,104,2025-12-18,none,27,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,thegreystone/email-mcp,16,1660,2026-03-01,noassertion,17,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,smithy-ai/smithy-ai,22,5403,2026-03-06,agpl-3.0,223,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,kousen/cosmic-catalog,11,1724,2025-09-01,mit,37,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,bavobbr/timefold-starter,6,1093,2026-02-09,none,142,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,vidyalai-in/claude-agent-sdk-java,11,5852,2026-01-29,mit,335,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,mkheck/migrate-struts,4,4347,2025-08-29,none,194,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,anvilsecure/bytebanter-burpai,1,2263,2025-11-04,none,20,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,leotyndale/EnDebugBubble,31,1388,2018-11-08,none,46,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,javiermiz/free-my-tv,11,11469,2026-10-21,mit,30,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,lambert0529/skills,12,176,2026-01-19,apache-2.0,25,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,piomin/sample-app-rhdh,1,52,2025-11-18,none,6,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,uncarbon-oss/helium-codegen,8,1326,2021-10-28,gpl-3.0,22,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,Backas03/VitaminMCP,5,6216,2026-07-30,mit,97,mcp,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,Cantara/kcp-memory,8,571,2026-03-03,noassertion,111,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,AzuraMC-Network/AzuraBedWars,44,42483,2025-03-23,agpl-3.0,360,claude,,0,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,johnnyblabs/intellij-openspec,10,22000,2026-03-19,noassertion,631,claude|copilot|cursor,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,TripleHelixProgramming/wpilog-mcp,14,16664,2026-03-14,mit,252,claude,claude,1,1,1,bot,"""claude code"" in:readme language:java stars:1..50"
+java,yao-beyond/debug-hunter,10,1321,2026-05-18,mit,27,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,use-ai-for-mc/debugbridge,4,1080,2026-04-09,mit,158,claude,claude,1,1,1,bot,"""claude code"" in:readme language:java stars:1..50"
+java,paiad/mcp-java-news-crawler,32,204,2025-12-10,mit,44,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,micronaut-projects/micronaut-fun,5,2266,2025-10-03,apache-2.0,63,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,Cap-go/capacitor-media-session,12,2628,2025-10-09,mpl-2.0,10,,Copilot,1,1,1,bot,"""claude code"" in:readme language:java stars:1..50"
+java,daniellaera/spring-angular-book-management,7,1618,2024-11-14,none,119,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,crosstech-solutions-bv/swing-mcp,4,3269,2026-07-03,mit,95,,Copilot|claude,1,1,1,bot,"""claude code"" in:readme language:java stars:1..50"
+java,hellomypastor/claude-agent-sdk-java,11,110,2026-05-06,apache-2.0,97,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,onlyGuo/agent4j,30,836,2026-05-11,gpl-3.0,69,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,caudal-labs/caudal,7,132,2026-03-03,apache-2.0,47,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,KaotoIO/forage,23,5923,2025-08-07,apache-2.0,666,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,pzalutski-pixel/javalens-mcp,50,3178,2025-12-27,mit,896,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,gorogoro-space/FrameGuard,3,176,2017-05-05,lgpl-3.0,5,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,fiji/fiji-llm,34,5220,2025-08-27,bsd-2-clause,153,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,iT-CAF/CAF-TV,7,31913,2026-10-23,none,21,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,Coaixy/android_wh_physicalfitness_analyse,30,40504,2026-05-18,none,38724,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,wrxck/namecheap-mcp,6,64,2026-02-17,mit,16,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,agorapulse/micronaut-console,1,1826,2020-11-09,none,43,,claude,1,1,1,bot,"""claude code"" in:readme language:java stars:1..50"
+java,EvanMi/learn-claude-code-java,5,216,2026-03-10,none,34,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
+java,streamshub/streamshub-mcp,5,3920,2026-01-28,apache-2.0,507,claude|copilot|cursor|windsurf,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,west3436/ftbquests-mcp,1,465,2026-06-17,mit,40,mcp,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,SagiMedina/handoff,3,19172,2026-04-07,mit,21,claude,,1,1,1,artifact,"""claude code"" in:readme language:java stars:1..50"
+java,riteshekbote/DedupeAI,2,2663,2026-06-18,mit,12,,,1,1,0,readme,"""claude code"" in:readme language:java stars:1..50"
