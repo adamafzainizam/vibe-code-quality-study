@@ -1,0 +1,276 @@
+language,repo,kinds,n_kinds,has_instr_file,instr_kind,instr_path,instr_chars,init_header,repo_named,generic_marker,code_blocks,headings,dir_subdirs,dir_substantive,first_line
+typescript,dreamide/dream,claude,1,1,claude,CLAUDE.md,11,0,0,0,0,0,,0,@AGENTS.md
+typescript,luisfer/ubon,cursor,1,0,,,0,0,0,0,0,0,,0,
+typescript,Team-Quaver/quaver-music,claude,1,1,claude,ui/CLAUDE.md,68657,0,1,0,8,32,,0,## Development
+typescript,WebDevPeterGriffin/The-VibeCode-Bible,claude|cursor,2,1,claude,.agent/skills/claude-seo/CLAUDE.md,7544,0,1,0,2,8,skills,1,# Claude SEO: Universal SEO Analysis Skill
+typescript,kargnas/vscode-ext-tmux-worktree,claude,1,1,claude,CLAUDE.md,10,0,0,0,0,0,,0,@AGENTS.md
+typescript,metaspartan/cybara,claude,1,1,claude,CLAUDE.md,6044,0,1,0,36,27,,0,# AI Coding Rules for Cybara Agent Platform
+typescript,dergigi/vibeline,cursor,1,0,,,0,0,0,0,0,0,,0,
+typescript,SumantxD/shrike,claude,1,1,claude,CLAUDE.md,2488,0,1,0,0,4,,0,# Shrike: working rules for coding agents
+typescript,hypercodism/alpine-code,claude,1,0,,,0,0,0,0,0,0,,1,
+typescript,R4YGULAR/prompt-buddy,claude,1,1,claude,CLAUDE.md,3091,1,1,0,4,22,,0,# CLAUDE.md
+typescript,bewithkhan/bansat,claude,1,0,,,0,0,0,0,0,0,,0,
+typescript,yerdaulet-damir/vibe-coding-rules,claude|cursor,2,1,claude,CLAUDE.md,20077,0,1,0,28,28,rules|skills,1,# CLAUDE.md — vibecodex
+typescript,nikandr-surkov/ai-saas-starter,claude|copilot|cursor,3,1,claude,CLAUDE.md,901,0,0,0,0,1,agents|hooks|rules|skills,1,@AGENTS.md
+typescript,odefun/ode,claude,1,1,claude,CLAUDE.md,87,0,0,0,0,1,,1,# Project notes moved
+typescript,heymegabyte/agent-skills,claude|cline_roo|continue|copilot|cursor|mcp|windsurf,7,1,claude,CLAUDE.md,24271,0,1,0,0,22,,0,# Emdash OS v6.1
+typescript,rigour-labs/rigour,claude,1,1,claude,CLAUDE.md,11,0,0,0,0,0,,0,@AGENTS.md
+typescript,exisz/IsItStable,claude,1,1,claude,CLAUDE.md,11,0,0,0,0,0,,0,@AGENTS.md
+typescript,skill-mill/agent-skill-porter,claude,1,0,,,0,0,0,0,0,0,skills,1,
+typescript,Xiaofan629/vibe-studio,claude,1,1,claude,CLAUDE.md,6566,0,1,0,4,30,,0,# Vibe Studio 项目指引
+typescript,vibehat/claude-task-manager,claude|mcp,2,1,claude,CLAUDE.md,2200,0,1,0,2,10,agents|commands|docs,1,# Claude Code Instructions
+typescript,melly-lgtm/inplan,claude,1,0,,,0,0,0,0,0,0,,1,
+typescript,RudderCode/Rudder,claude,1,1,claude,CLAUDE.md,11,0,0,0,0,0,,1,@AGENTS.md
+typescript,yfge/TalkReplay,claude,1,0,,,0,0,0,0,0,0,,0,
+typescript,toolprint/cco-mcp,claude|mcp,2,1,claude,CLAUDE.md,5160,1,0,0,18,40,,0,# CLAUDE.md
+typescript,kratai-desci/kratai,claude,1,0,,,0,0,0,0,0,0,,1,
+typescript,AishwaryShrivastav/vibe-testing,claude|cursor|mcp,3,1,claude,CLAUDE.md,5913,0,1,0,8,7,,0,# Vibe Test — Code-Aware Browser Testing Agent
+typescript,backblaze-b2-samples/vibe-coding-starter-kit,claude|copilot,2,1,claude,CLAUDE.md,45,0,0,0,0,0,,0,<!-- last_verified: 2026-05-19 -->
+typescript,totalumlabs/lovable-alternative,claude,1,1,claude,CLAUDE.md,168,0,0,0,0,1,,0,# CLAUDE.md
+typescript,appydave-templates/starter-nextjs-convex-ai,claude|mcp,2,1,claude,CLAUDE.md,29362,1,1,0,50,102,agents|commands,1,# CLAUDE.md
+typescript,purpleeddy/cladding,claude|cursor|mcp,3,1,claude,CLAUDE.md,9035,0,1,0,4,10,skills,1,# Maintainer guide for AI-assisted work on cladding
+typescript,stevepeak/kyoto,cursor,1,0,,,0,0,0,0,0,0,,0,
+typescript,openmimir/openmimir,claude,1,1,claude,videos/openmimir-demo/CLAUDE.md,8166,0,1,0,10,7,,0,# HyperFrames Composition Project
+typescript,prodlint/prodlint,claude,1,1,claude,CLAUDE.md,26918,1,1,1,10,18,,0,# CLAUDE.md
+typescript,Aidan945/SafeAgentDB,claude,1,1,claude,skills/safeagentdb/templates/agent-instructions/CLAUDE.md,1105,0,1,0,2,3,,0,# SafeAgentDB Claude Instructions
+typescript,enkhbold470/inky-gigachad,claude,1,1,claude,CLAUDE.md,312,0,1,0,0,3,,0,# Claude / agent notes
+typescript,kerplunkstudio/ccplus,claude,1,1,claude,CLAUDE.md,6365,0,1,0,2,15,agents|retrospectives|rules|skills,1,# cc+ - Claude Code Context
+typescript,vcmf/minmux,claude,1,1,claude,CLAUDE.md,12261,0,1,0,2,7,skills,1,# minmux
+typescript,byh3071-cpu/vhk,claude|cline_roo|copilot|cursor|windsurf,5,1,claude,CLAUDE.md,5246,0,1,0,0,10,agents|commands|skills,1,@AGENTS.md
+typescript,aiatelie/ai-atelie,claude,1,0,,,0,0,0,0,0,0,skills,1,
+typescript,TerryCM/vibegroup,mcp,1,0,,,0,0,0,0,0,0,,0,
+typescript,antondanv/treeyard,claude,1,1,claude,CLAUDE.md,11,0,0,0,0,0,,0,@AGENTS.md
+typescript,Ranteck/strong-mode,claude,1,1,claude,CLAUDE.md,13996,1,1,0,6,22,,0,# CLAUDE.md
+typescript,PatrickOgilvie/popcomputer-web,claude,1,0,,,0,0,0,0,0,0,skills,1,
+typescript,langadventurellc/task-trellis-mcp,claude|mcp,2,1,claude,CLAUDE.md,4280,0,1,0,2,21,hooks,1,# Instructions for working in the Task Trellis MCP
+typescript,AmerSarhan/darce-cli,claude,1,1,claude,CLAUDE.md,11,0,0,0,0,0,,0,@AGENTS.md
+typescript,BernhardJackiewicz/architect-to-product,mcp,1,0,,,0,0,0,0,0,0,,0,
+typescript,ababol/bnot,claude|cursor,2,1,claude,CLAUDE.md,10090,0,1,0,10,24,skills,1,# CLAUDE.md — Bnot
+typescript,Slopdar/slopdar,claude,1,0,,,0,0,0,0,0,0,skills,1,
+typescript,reallongnguyen/nestjs-vibe-coding,cursor,1,0,,,0,0,0,0,0,0,,0,
+typescript,Gitleonan/mdPlusPlus,claude,1,1,claude,CLAUDE.md,7696,1,1,0,4,18,,0,# CLAUDE.md
+typescript,FishWoWater/Minimal3DStudio,cursor,1,0,,,0,0,0,0,0,0,,0,
+typescript,bworlds-co/clodable,claude,1,1,claude,CLAUDE.md,2979,0,1,0,2,3,,0,# Working on Clodable
+typescript,statico/meshtastic-cli,claude,1,1,claude,CLAUDE.md,4181,0,1,0,16,9,,0,# Meshtastic CLI Viewer
+typescript,dergigi/vibeline-ui,cursor,1,0,,,0,0,0,0,0,0,,0,
+typescript,olosegres/charness,claude,1,1,claude,CLAUDE.md,47760,0,1,1,0,7,,0,# Charness — agent guide
+typescript,lwinmoe51/pisilist,claude|mcp,2,1,claude,CLAUDE.md,14450,1,1,0,14,23,agents|skills,1,# CLAUDE.md
+typescript,aero-work/aero-work,claude,1,1,claude,CLAUDE.md,8085,1,1,0,10,37,,0,# CLAUDE.md
+typescript,jalcantarab/v0-vibecodex,cursor,1,1,cursor,.cursorrules,6217,0,1,0,8,30,,0,# ⚠️ Legacy Notice (2025): This file is deprecated
+typescript,AnthusAI/Vibe-Coding-Workbench,cursor,1,1,cursor,.cursorrules,5350,0,1,0,6,12,,0,# Vibe Coding Workbench
+typescript,wubin28/book-vibe-coding-in-action,cursor,1,0,,,0,0,0,0,0,0,,0,
+typescript,f1974939505/tmuxes,claude,1,1,claude,CLAUDE.md,160,0,0,0,0,1,,0,# Claude Notes
+typescript,p2p2sp/viber,claude,1,1,claude,CLAUDE.md,14795,1,1,0,0,4,rules,1,# CLAUDE.md
+typescript,smartworldarafath/Material-3-Expressive-Screen-UI,claude,1,1,claude,CLAUDE.md,11,0,0,0,0,0,,0,@AGENTS.md
+typescript,vibestackdev/vibe-stack,claude|cursor,2,1,claude,CLAUDE.md,5426,0,1,0,4,12,,0,# CLAUDE.md — Vibe Stack Architecture Rules
+typescript,mory-dev/sudonotes,claude,1,0,,,0,0,0,0,0,0,,1,
+typescript,selfishprimate/yojimbo,claude,1,1,claude,CLAUDE.md,2652,0,1,0,2,7,commands,1,# Project: Yojimbo
+typescript,Gildaciolopes/agentic-dev-stack,claude,1,1,claude,templates/project/CLAUDE.md,3984,0,1,1,2,11,,0,"<!-- Starter CLAUDE.md. Fill the <PLACEHOLDERS>, delete sections you don't need, delete these comments."
+typescript,anton-g-kulikov/metacoding,,0,0,,,0,0,0,0,0,0,,0,
+javascript,xiaobei930/cc-best,claude,1,1,claude,CLAUDE.md,4020,0,1,1,4,15,learned|mcp-configs|ralph-prompts|screenshots,1,# {{PROJECT_NAME}} Constitution
+javascript,autonomous-ai/autonomous-vibe,claude,1,1,claude,CLAUDE.md,12043,1,1,0,9,25,skills,1,# CLAUDE.md
+javascript,QAInsights/awesome-ai-tools,claude,1,0,,,0,0,0,0,0,0,,0,
+javascript,pe-menezes/vibeflow,claude,1,1,claude,CLAUDE.md,222,0,1,0,0,1,,0,# Vibeflow repository instructions
+javascript,anzax/dockashell,claude,1,1,claude,CLAUDE.md,2936,1,1,0,2,9,,0,# CLAUDE.md
+javascript,Berrry-Computer/speakbuild,claude,1,1,claude,CLAUDE.md,1723,0,1,0,2,5,,0,# Everything App Development Guide
+javascript,rizukirr/vibekit,claude,1,1,claude,CLAUDE.md,2656,0,1,0,0,4,,0,# vibekit
+javascript,cobanov/pocketvibe,claude,1,1,claude,template/CLAUDE.md,11,0,0,0,0,0,,0,@AGENTS.md
+javascript,kiaquila/unicorn-hub,claude,1,1,claude,CLAUDE.md,753,0,1,0,0,4,,0,# CLAUDE.md — Unicorn Hub
+javascript,th3vib3coder/vibe-science,claude,1,1,claude,CLAUDE.md,8733,0,1,0,0,8,rules|skills,1,# Vibe Science v7.0 TRACE — Project Constitution
+javascript,maksutovic/joycraft,claude,1,1,claude,CLAUDE.md,233,0,0,0,0,1,agents|hooks|skills,1,@AGENTS.md
+javascript,lglucas/ai-dev-operating-system,claude,1,1,claude,CLAUDE.md,3222,0,1,0,4,5,agents|commands|hooks|rules|skills,1,# CLAUDE.md — AI Dev Operating System
+javascript,stroupaloop/pr-vibe,claude,1,1,claude,CLAUDE.md,19569,0,1,0,10,62,,0,# pr-vibe Context for Claude 🎵
+javascript,LiWeny16/create-harness-vibe-coding,claude,1,1,claude,CLAUDE.md,7695,0,1,0,0,10,agents|commands|rules|skills,1,# CLAUDE.md
+javascript,devrel-kr/github-copilot-bootcamp-2025,copilot,1,1,copilot,complete/java/demo/.github/copilot-instructions.md,223,0,0,0,0,0,,0,"- @azure Rule - Use Azure Best Practices: When generating code for Azure, running terminal commands for Azure, or perfor"
+javascript,CGSOG-JumpStarts/JumpStart-AutoNav,claude|copilot|cursor|windsurf,4,1,claude,CLAUDE.md,5141,0,1,0,0,5,,0,# Jump Start Framework Instructions
+javascript,midatlanticAI/PreFlight,claude,1,1,claude,CLAUDE.md,9986,0,1,0,2,15,,0,# CLAUDE.md
+javascript,cducote/remoteCC,claude,1,0,,,0,0,0,0,0,0,,0,
+javascript,DavidVeksler/potemkin-pipeline,claude,1,0,,,0,0,0,0,0,0,,1,
+javascript,hwyuanzi/LiquidGlass-UI,cursor,1,0,,,0,0,0,0,0,0,,0,
+javascript,ilramdhan/start-from-here,claude|copilot,2,1,claude,skills/start-from-here/assets/templates/CLAUDE.md,860,0,1,1,0,2,,0,<!-- guidance: OPTIONAL file. Create it ONLY if the team uses Claude Code. It is a thin pointer: all shared rules live i
+javascript,yagyeshVyas/VibeGuard,claude|mcp,2,0,,,0,0,0,0,0,0,,0,
+javascript,zzapril/LoopPilot,claude,1,0,,,0,0,0,0,0,0,commands|skills,1,
+javascript,rizvee/multimodel-dev-os,claude|cursor,2,1,claude,adapters/claude/CLAUDE.md,1028,0,1,0,0,5,,0,<!-- AUTO-GENERATED REFERENCE — Source of truth: /AGENTS.md -->
+javascript,mp-se/ha-dashboard,copilot,1,1,copilot,.github/copilot-instructions.md,6308,0,1,0,0,9,,0,# GitHub Copilot Instructions
+javascript,usmanmanii/realitygate,claude,1,1,claude,.claude/CLAUDE.md,1306,0,1,0,0,2,,1,# RealityGate maintainer instructions
+javascript,Mun1to/Vibeset,claude,1,0,,,0,0,0,0,0,0,skills,1,
+javascript,imMamdouhaboammar/Riftbook,claude,1,0,,,0,0,0,0,0,0,commands|homunculus|skills,1,
+javascript,neodk2004/vibewright,claude,1,0,,,0,0,0,0,0,0,skills,1,
+javascript,imMamdouhaboammar/unslop-preflight,claude,1,0,,,0,0,0,0,0,0,homunculus|skills,1,
+javascript,mdsohaib/screenshot-time-machine,claude,1,1,claude,CLAUDE.md,11,0,0,0,0,0,,0,@AGENTS.md
+javascript,boranb/ennyn,claude,1,1,claude,.claude/CLAUDE.md,3258,0,1,0,0,5,,1,# Ennyn
+javascript,Leoomk/contextmap,cursor,1,1,cursor,.cursorrules,3091,0,1,0,0,6,,0,# =========================================================================
+javascript,stilero/bankan,claude,1,1,claude,CLAUDE.md,6198,1,1,0,2,16,hooks,1,# CLAUDE.md
+javascript,dui14/vibe-coding-workflow,claude|copilot,2,1,claude,CLAUDE.md,10,0,0,0,0,0,,0,@AGENTS.md
+javascript,kyrie2to11/Zephyrus_AI_DJ,claude,1,1,claude,CLAUDE.md,2345,0,1,0,2,5,,0,# CLAUDE.md
+javascript,bmubook/ag-launchpad-ar,claude|cursor,2,1,claude,CLAUDE.md,11416,0,1,0,0,9,agents|hooks|rules|scripts|skills|tests,1,# &rlm;CLAUDE.md — دستور التشغيل في Claude Code (AG Launchpad AR)
+javascript,PacktPublishing/Build-with-Claude-Code,claude,1,1,claude,Study-01/CLAUDE.md,1975,1,1,0,8,10,,0,# CLAUDE.md
+javascript,rohitbhardwaj/ChatGPTSoftwareArchitects,claude,1,1,claude,Act 4 DELEGATE - Claude Code/06_Starter_Repo/CLAUDE.md,3611,0,1,0,0,6,,0,# CLAUDE.md — ShopSmart Order API
+javascript,MikeBets/ai-basic-browser-v1,claude,1,1,claude,CLAUDE.md,1924,0,1,0,2,11,,0,# Mike Comet - AI Browser Project
+javascript,flipperdevices/flipperone-testing,claude,1,1,claude,fake-flipctl/CLAUDE.md,16721,0,1,0,16,29,,0,# fake-flipctl
+javascript,lucas-datacamp/vibe-design-system,claude|cursor,2,1,claude,CLAUDE.md,1319,0,1,0,2,4,skills,1,# Summer Vibes: Create Your Design System Using Cursor
+javascript,bezael/ai-workflow-kit,claude|copilot|cursor,3,1,claude,CLAUDE.md,11,0,1,0,0,0,,0,@AGENTS.md
+javascript,matdaaiga-kr/github-copilot-workshop,copilot,1,1,copilot,start/backend/.github/copilot-instructions.md,1271,0,1,0,0,8,,0,"<!-- Use this file to provide workspace-specific custom instructions to Copilot. For more details, visit https://code.vi"
+javascript,giang6283623/minimal-vibe-coding-kit,claude|cursor,2,1,claude,CLAUDE.md,2866,0,1,0,2,6,agents|commands|rules|skills,1,@AGENTS.md
+javascript,wix/skills,mcp,1,0,,,0,0,0,0,0,0,,0,
+rust,toolprint/just-mcp,claude|mcp,2,1,claude,CLAUDE.md,17278,1,1,0,36,87,,0,# CLAUDE.md
+rust,leolaporte/beatcheck,claude,1,1,claude,CLAUDE.md,3684,0,1,0,2,11,,0,# BeatCheck (RSS Reader)
+rust,2AMLogic/vibesql,claude,1,1,claude,CLAUDE.md,21213,0,1,0,29,39,agents|commands|skills,1,# VibeSQL
+rust,siropkin/budi,claude,1,1,claude,CLAUDE.md,166,0,0,0,0,1,,0,# CLAUDE.md
+rust,BetaYao/seahelm,claude,1,1,claude,CLAUDE.md,81328,1,1,0,4,25,,0,# CLAUDE.md
+rust,panbanda/omen,claude,1,1,claude,CLAUDE.md,16192,1,1,0,10,23,,0,# CLAUDE.md
+rust,pixlie/SmartCrawler,claude,1,1,claude,CLAUDE.md,3195,1,1,1,14,27,,0,# CLAUDE.md
+rust,akshan-main/vibe-check,claude,1,0,,,0,0,0,0,0,0,,0,
+rust,condrdev/condr,claude|cursor,2,1,claude,CLAUDE.md,24,0,0,0,0,1,,0,# CLAUDE.md
+rust,tenatarika/vex,claude,1,0,,,0,0,0,0,0,0,skills,1,
+rust,hongxin/RealConsole,claude,1,1,claude,CLAUDE.md,4551,0,1,0,10,13,commands,1,# RealConsole 项目指南
+rust,johnhkchen/my-little-soda,claude,1,1,claude,CLAUDE.md,16529,0,1,0,12,50,,0,# Claude Development Notes
+rust,Loctree/loctree,claude|copilot|mcp,3,1,copilot,.github/copilot-instructions.md,1283,0,1,0,0,6,,0,---
+rust,uwzis/UniSpec,claude,1,0,,,0,0,0,0,0,0,,0,
+rust,toolprint/vibe-workspace,claude,1,1,claude,CLAUDE.md,6706,1,1,0,6,29,,0,# CLAUDE.md
+rust,NxTsh/linefeed,claude,1,1,claude,CLAUDE.md,2815,0,1,0,0,5,,0,# CLAUDE.md — agent context for Linefeed
+rust,zorya-development/north,claude,1,1,claude,CLAUDE.md,7904,0,1,0,14,18,skills,1,# CLAUDE.md
+rust,emircan-sahin/gitviber,claude,1,0,,,0,0,0,0,0,0,skills,1,
+rust,flolibio/tailr,claude,1,1,claude,CLAUDE.md,6295,1,1,0,18,21,,0,# CLAUDE.md
+rust,lh3/badclip,claude,1,1,claude,CLAUDE.md,32583,0,1,0,6,16,,0,# CLAUDE.md
+rust,patrickreed22/vibe-kanban,claude,1,1,claude,CLAUDE.md,2911,0,1,0,0,8,,0,# Repository Guidelines
+rust,yusei531642/vibe-editor,claude|mcp,2,1,claude,CLAUDE.md,6341,0,1,0,0,18,agents|skills,1,# vibe-editor
+rust,Cloud370/kuku,claude,1,1,claude,CLAUDE.md,4360,0,1,0,2,10,,0,# AGENTS.md
+rust,Hakureirm/vibird,mcp,1,0,,,0,0,0,0,0,0,,0,
+rust,mashPermz/minicraft,claude,1,1,claude,CLAUDE.md,622,0,1,0,0,1,,0,# minicraft 開発ルール
+rust,555aaditya/Svetra,claude,1,0,,,0,0,0,0,0,0,,0,
+rust,arawlins/toll-optimizer,claude,1,1,claude,CLAUDE.md,10,0,0,0,0,0,,0,@AGENTS.md
+rust,Mustenaka/OneKaleidoscope,claude,1,1,claude,CLAUDE.md,3023,0,1,0,2,8,,0,# CLAUDE.md — OneKaleidoscope 工作方式
+rust,ishida-supsys/oretachi,claude,1,1,claude,CLAUDE.md,2402,0,1,0,0,5,skills,1,# oretachi — リポジトリ共通の作業ルール
+rust,nxtvoid/hoshi,claude,1,1,claude,CLAUDE.md,11,0,0,0,0,0,,0,@AGENTS.md
+rust,jasdian/claude-crew,claude,1,1,claude,CLAUDE.md,6502,0,1,0,6,21,agents|skills,1,# CLAUDE.md
+rust,lamlet/lamlet,claude,1,0,,,0,0,0,0,0,0,,1,
+rust,Qu3ltron/RepOGovnor,claude|cursor,2,1,claude,CLAUDE.md,6745,0,1,1,0,9,skills,1,# RepOGovnor — Agent Instructions
+rust,glferreira-devsecops/hullcheck,claude|cursor|mcp,3,1,claude,tests/fixtures/vuln/CLAUDE.md,39,0,0,0,0,1,,0,# Project rules
+rust,Zoranner/memo-brain,cursor,1,0,,,0,0,0,0,0,0,,0,
+rust,zhenlohuang/vibemate,claude,1,1,claude,CLAUDE.md,2990,0,1,0,0,7,,0,# Repository Guidelines
+rust,Lixsuz86/Aurora,cursor,1,1,cursor,.cursorrules,865,0,1,0,0,1,,0,# Aurora Programming Language - Cursor & Agent Rules
+rust,jherforth/Monastery,claude,1,0,,,0,0,0,0,0,0,,0,
+rust,neerajsunil/ion,claude,1,1,claude,CLAUDE.md,3141,0,1,0,0,5,,0,# Ion
+rust,davidcastilloc/rust-webview-vst-template,claude|cursor,2,1,claude,CLAUDE.md,2138,0,1,0,0,4,,0,# Instructions for AI Coding Agents (`CLAUDE.md` / `.cursorrules`)
+rust,melgarafael/lina-space,claude,1,1,claude,CLAUDE.md,7258,0,1,0,0,6,skills,1,# CLAUDE.md — Lina Space (guardião do norte)
+rust,opcop/amux,claude,1,1,claude,CLAUDE.md,5862,1,1,0,2,13,hooks,1,# CLAUDE.md
+rust,neeerp/RustMS,claude,1,1,claude,CLAUDE.md,10265,0,1,0,16,8,,0,# RustMS Agent Guide
+rust,milankinen/airlock,claude,1,1,claude,CLAUDE.md,7480,0,1,0,12,11,hooks|sandbox|skills|worktrees,1,Lightweight VM based sandbox for easy untrusted code execution.
+rust,justinmoon/pika,claude|mcp,2,1,claude,CLAUDE.md,2193,0,1,0,0,4,skills,1,Run `./scripts/agent-brief` once at the start of each new agent session in this worktree (not every turn).
+rust,Zoxc/varde,claude,1,1,claude,CLAUDE.md,11,0,1,0,0,0,,0,@AGENTS.md
+rust,champierre/live-scratch,claude,1,1,claude,CLAUDE.md,2308,0,1,0,4,8,,0,# CLAUDE.md
+rust,Mai0313/VibeCodingTracker,claude,1,0,,,0,0,0,0,0,0,,1,
+java,ungurenko/cleanhome-tv,claude,1,1,claude,CLAUDE.md,11,0,0,0,0,0,,0,@AGENTS.md
+java,tattwamasii2p/mini-agi-planner-hybrid,claude,1,1,claude,CLAUDE.md,6439,1,1,0,6,9,,0,# CLAUDE.md
+java,xxueewa/system-design-interview-coach,claude,1,1,claude,CLAUDE.md,873,0,1,0,0,3,,0,# System Design Interview Prep
+java,marcusgreenwood/vibecraft,cursor,1,1,cursor,.cursorrules,5842,0,1,0,6,25,,0,# Vibecraft AI Development Rules 🤖💥
+java,roryp/vibecoding,copilot,1,1,copilot,.github/copilot-instructions.md,2047,0,0,0,0,9,,0,# Copilot Instructions — Vibe Coding Workshop
+java,vepo/issues,claude|cursor,2,1,claude,CLAUDE.md,7078,1,1,0,4,8,agents|skills,1,# CLAUDE.md
+java,Tib3rius/Collector,claude,1,1,claude,CLAUDE.md,4302,1,1,0,2,7,,0,# CLAUDE.md
+java,outlandnish/ghidra-tms320c28x,claude,1,1,claude,CLAUDE.md,19098,1,1,0,4,20,,0,# CLAUDE.md
+java,dedatech/gsms,claude,1,1,claude,CLAUDE.md,22741,1,1,1,44,83,,0,# CLAUDE.md
+java,is-wuyi/Syncmaterial,claude,1,1,claude,CLAUDE.md,4908,1,1,0,6,18,,0,# CLAUDE.md
+java,sivaprasadreddy/agentic-expense-manager,claude,1,1,claude,CLAUDE.md,302,1,0,0,0,2,,0,# CLAUDE.md
+java,StrategyRadar/strategyradar-chiringuito-example,claude,1,1,claude,CLAUDE.md,6557,0,1,0,0,16,agents,1,# El Chiringuito App Project Instructions
+java,jachymb/JetBrainsStanPlugin,claude,1,1,claude,CLAUDE.md,15922,0,1,0,2,15,,0,This is a JetBrains IDE plugin for the Stan statistical modeling language.
+java,wxb-gs/zhiguang_be_vibe_coding,claude,1,1,claude,CLAUDE.md,3164,1,1,0,0,8,,0,# CLAUDE.md
+java,metoo2008/vibeterm,claude,1,1,claude,CLAUDE.md,1384,0,1,0,0,6,,0,# VibeTerm — 为 vibe coding 优化的 Android SSH 终端
+java,patrickrb/JTTYAF,claude,1,1,claude,CLAUDE.md,93,0,1,0,0,1,,0,# FT8AF
+java,giveen/zap-extension-aitrafficanalyst,copilot,1,1,copilot,.github/copilot-instructions.md,4301,0,1,0,0,0,,0,---
+java,Harley-xk/n-2,claude,1,1,claude,CLAUDE.md,10280,1,1,0,2,9,,0,# CLAUDE.md
+java,jwhenry28/claude-burp-displayer,claude,1,1,claude,CLAUDE.md,5276,1,1,0,6,18,,0,# CLAUDE.md
+java,rohitbhardwaj/ClaudeCodeArchitecture,claude,1,1,claude,act 2a/act2_assignment4_prompt_upgrade_system_level/source/checkout-service/CLAUDE.md,1321,0,0,0,0,7,,0,# CLAUDE.md — Checkout Service
+java,sfkamath/jvm-hotpath,claude,1,1,claude,CLAUDE.md,795,0,1,0,0,4,,0,# Claude Code Instructions
+java,getdipakkumar2008-coder/sprintbootAppwith-spring-ai-agent-utils,claude,1,1,claude,speckit-approach/CLAUDE.md,779,0,1,0,0,1,,0,# CLAUDE.md — speckit-approach
+typescript,shipstatic/ship,claude,1,1,claude,CLAUDE.md,103966,0,1,1,20,57,,0,# CLAUDE.md
+typescript,lroolle/cursor-pulse,claude|cursor,2,1,claude,CLAUDE.md,5344,1,1,0,12,22,,0,# CLAUDE.md
+typescript,emullernl/abundio,claude,1,1,claude,CLAUDE.md,70425,1,1,0,10,19,skills,1,# CLAUDE.md
+typescript,shipstatic/mcp,claude,1,1,claude,CLAUDE.md,41946,0,1,0,12,22,,0,# CLAUDE.md
+typescript,artificemachine/pencil-sync,claude,1,1,claude,CLAUDE.md,7994,0,1,0,4,19,,0,# pencil-sync
+typescript,r10d1nsec/hephaestus-forge,claude,1,1,claude,CLAUDE.md,3574,1,1,0,0,5,,0,# CLAUDE.md
+typescript,saturadev/satura-space,claude,1,1,claude,CLAUDE.md,11,0,0,0,0,0,,0,@AGENTS.md
+typescript,johunsang/vive-md,claude|mcp,2,1,claude,CLAUDE.md,6286,0,1,0,2,13,skills,1,# vive-md 프로젝트 가이드
+typescript,roboco-io/roboco-cli,claude,1,1,claude,CLAUDE.md,3580,0,1,0,4,9,commands|skills,1,# CLAUDE.md — ROBOCO CLI
+typescript,MuhammadUzair1/Vibe-Engineering-SMIT,claude,1,1,claude,Class 7/CLAUDE.md,2246,1,1,0,0,5,,1,# CLAUDE.md
+typescript,becloudready/fullstack-bootcamp,claude,1,0,,,0,0,0,0,0,0,,0,
+typescript,microsoft/github-agent-mode-webinar,copilot,1,1,copilot,.github/copilot-instructions.md,2624,0,1,0,0,7,,0,# OctoCAT Supply Chain Management Application – General Copilot Instructions
+typescript,WilliamAvHolmberg/threejs-mapbox-mmorpg,cursor,1,0,,,0,0,0,0,0,0,,0,
+typescript,vibecode/mobile-template-1,cursor,1,0,,,0,0,0,0,0,0,,0,
+typescript,roboco-io/handson-vibecoding-demo,claude|cursor|windsurf,3,1,claude,CLAUDE.md,4590,1,1,0,8,34,,0,# CLAUDE.md
+typescript,getAlby/sandbox,claude|mcp,2,1,claude,CLAUDE.md,3127,0,1,0,0,13,,0,# Alby Sandbox - Development Guide
+typescript,Hands-On-Vibe-Coding/realworld-vibe-coding,claude,1,1,claude,CLAUDE.md,15654,1,1,0,22,66,commands,1,# CLAUDE.md
+typescript,devstefancho/vibe-coding-fastcampus-project,claude|mcp,2,1,claude,PART_03/CLAUDE.md,125,0,0,0,0,2,,0,# 내 정보
+typescript,verylabs/veryterm,claude,1,1,claude,CLAUDE.md,2441,1,1,0,6,13,,0,# CLAUDE.md
+typescript,0xc00010ff/proq,claude,1,1,claude,CLAUDE.md,18479,0,1,0,6,20,skills,1,# proq — Claude Code Guide
+typescript,angular-university/typescript-bootcamp,mcp,1,0,,,0,0,0,0,0,0,,0,
+typescript,headcodecms/headcodecms,claude,1,1,claude,CLAUDE.md,11,0,0,0,0,0,,0,@AGENTS.md
+typescript,microsoft/Build26-OD810-build-fast-not-fragile-with-rayfin-on-microsoft-fabric,copilot,1,1,copilot,.github/copilot-instructions.md,2174,0,1,1,0,1,,0,This is a Microsoft Build 2026 session content repository.
+typescript,symunona/obsidian-hermes,windsurf,1,0,,,0,0,0,0,0,0,,0,
+typescript,Sh4r1ock/SoloEngine,claude,1,1,claude,vendor/CLAUDE.md,9,0,0,0,0,0,,0,AGENTS.md
+typescript,00MB/agent-cards,claude,1,1,claude,CLAUDE.md,11,0,1,0,0,0,,0,@AGENTS.md
+typescript,wordbricks/webcode,claude,1,0,,,0,0,0,0,0,0,,0,
+typescript,cherif-fall/company-os,claude,1,1,claude,CLAUDE.md,5321,0,1,0,2,22,,0,# CLAUDE.md
+typescript,eoinjordan/gb-studio-agent,copilot,1,1,copilot,.github/copilot-instructions.md,5497,0,1,0,0,1,,0,"<!-- Use this file to provide workspace-specific custom instructions to Copilot. For more details, visit https://code.vi"
+typescript,felipap/nudge,cursor,1,0,,,0,0,0,0,0,0,,0,
+typescript,AI-Maker-Space/AIEO2,cursor,1,0,,,0,0,0,0,0,0,,0,
+typescript,burakorkmez/course-platform,claude,1,1,claude,CLAUDE.md,79,0,1,0,0,0,,0,@AGENTS.md
+typescript,MansoorMajeed/infra-roadmap,claude,1,1,claude,CLAUDE.md,7242,0,1,0,8,19,,0,# CLAUDE.md
+typescript,angular-university/stripe-course,mcp,1,0,,,0,0,0,0,0,0,,0,
+typescript,vibe-coding-paradigm/Realworld-build-from-prd,claude,1,1,claude,CLAUDE.md,7788,1,1,0,6,35,commands,1,# CLAUDE.md
+typescript,jeremymcs/vibe-coders-companion,claude,1,1,claude,CLAUDE.md,4832,1,1,0,4,20,skills,1,# CLAUDE.md
+typescript,day-ai/day-ai-sdk,claude,1,1,claude,CLAUDE.md,8375,0,1,0,6,14,commands,1,# Day AI SDK - Claude Context
+typescript,liutao773680119-cmyk/github-explorer,claude|copilot|cursor,3,1,claude,CLAUDE.md,37784,0,1,1,108,110,,0,# CLAUDE.md — GitHub 热门解读
+typescript,bishopZ/2026-Boilerplate,cursor,1,0,,,0,0,0,0,0,0,,0,
+typescript,joel-sgc/BambooMobile,claude,1,0,,,0,0,0,0,0,0,,0,
+javascript,LLM-Coding/vibe-coding-risk-radar,claude,1,1,claude,CLAUDE.md,5002,1,1,0,2,9,skills,1,# CLAUDE.md
+javascript,skyciv/skyciv-ai-skills,claude|copilot,2,1,claude,CLAUDE.md,16562,1,1,0,6,8,,0,# CLAUDE.md
+javascript,LilMGenius/win-hooks,claude,1,1,claude,CLAUDE.md,48410,0,1,0,2,50,,0,# Win-Hooks
+javascript,0-CODE/viepilot,claude,1,0,,,0,0,0,0,0,0,agents,1,
+javascript,keith-wohnv/Static-Ads,claude,1,1,claude,CLAUDE.md,8062,1,1,0,6,26,commands|skills,1,# CLAUDE.md
+javascript,eightkb/2026-August,claude|mcp,2,1,claude,1-Chrissy LeMaire-Enterprise Vibe Coding/CLAUDE.md,1046,0,0,0,0,2,,0,# CLAUDE.md
+javascript,neetibut/cohort-pulse,claude,1,1,claude,CLAUDE.md,3125,0,1,0,4,7,skills,1,"# CLAUDE.md — Cohort Pulse Board (v2, Multi-Room)"
+javascript,planetoftheweb/vibe-glossary,claude,1,1,claude,CLAUDE.md,2211,0,1,0,0,5,commands,1,"# VibeGlossary, Project Instructions"
+javascript,kevinherzig/MudiModem,claude,1,1,claude,CLAUDE.md,65863,0,1,1,26,30,,0,"# MudiModem — modem control panel inside the GL-E5800 ""Mudi"" web admin"
+javascript,Zenobia000/vibeCoding-mcp,cursor,1,1,cursor,.cursorrules,11510,0,1,0,18,37,,0,# .cursorrules 文件：軟體開發與 AGI 融合指引 (Windows 環境優化版)
+javascript,kx-code/vibe-coding-analytics,claude|copilot|cursor,3,1,claude,CLAUDE.md,321,0,1,0,0,1,,0,# vibe-coding-analytics Claude Code Instructions
+javascript,leobrqz/VibedGames-benchmark,copilot,1,1,copilot,.github/copilot-instructions.md,12160,0,1,0,0,18,,0,---
+javascript,seed0001/NOVA,cursor,1,1,cursor,.cursorrules,355,0,1,0,0,1,,0,# NOVA — Project Rules
+javascript,acdtrx/wisp,claude,1,1,claude,CLAUDE.md,490,0,0,0,0,0,,0,@AGENTS.md
+javascript,techpage383/fx-checker,claude,1,1,claude,CLAUDE.md,841,0,0,0,0,0,,0,【役割設定】
+javascript,NikAgs/ChessSkins,claude,1,1,claude,CLAUDE.md,660,0,1,0,0,3,,0,# Instructions for AI assistants working in this repo
+javascript,mike32snake/premier-estate-planning,claude,1,1,claude,CLAUDE.md,11087,0,1,0,10,20,,0,# CLAUDE.md — Premier Estate Planning (PEP) site
+javascript,SaZikang/StoX,claude,1,1,claude,intro-video/CLAUDE.md,7237,0,0,0,10,7,skills,1,# HyperFrames Composition Project
+javascript,coder4nix/TeslaTV,claude,1,0,,,0,0,0,0,0,0,,0,
+javascript,David18241/HR-Google-Sheet,claude,1,1,claude,CLAUDE.md,4931,1,1,0,2,17,,0,# CLAUDE.md
+javascript,runbear-io/skills,claude,1,1,claude,CLAUDE.md,2882,1,1,0,2,10,,0,# CLAUDE.md
+javascript,omerfarukkural/Mutluet,copilot|cursor,2,1,copilot,.github/copilot-instructions.md,223,0,0,0,0,0,,0,"- @azure Rule - Use Azure Best Practices: When generating code for Azure, running terminal commands for Azure, or perfor"
+javascript,Pharkie/pharkie-ojs-plugins,claude|mcp,2,1,claude,CLAUDE.md,26385,0,1,0,0,18,,0,# CLAUDE.md
+javascript,anaperaita/quiz-app,claude,1,1,claude,CLAUDE.md,6225,0,1,0,8,19,,0,# Quiz App - Investment Modules
+javascript,RiddlenBaba/Riddlen,claude,1,1,claude,CLAUDE.md,6534,0,1,0,8,34,,0,# Claude Code Configuration - Riddlen Project
+rust,jiaxux/gato,claude,1,1,claude,web/CLAUDE.md,4075,0,1,0,0,3,,0,# Web Dashboard Guidelines
+rust,coko7/watari,claude,1,1,claude,CLAUDE.md,7328,1,1,0,2,6,,0,# CLAUDE.md
+rust,startRED/faber,claude,1,1,claude,CLAUDE.md,11,0,0,0,0,0,skills,1,@AGENTS.md
+rust,mscheurwater/llama-hud,claude,1,1,claude,CLAUDE.md,3837,0,1,0,8,13,,0,# CLAUDE.md
+rust,madebyaris/chaca-scanner,cursor,1,0,,,0,0,0,0,0,0,,0,
+rust,MarkMcCaskey/factorioctl,claude,1,1,claude,CLAUDE.md,13781,0,1,0,32,42,,0,# Factorio AI Agent
+rust,ArcticLampyrid/aur-mirror-meta,claude,1,1,claude,CLAUDE.md,11,0,0,0,0,0,,0,@AGENTS.md
+rust,dark-incorporated/bevy_fairy,claude,1,1,claude,CLAUDE.md,34126,0,1,0,6,23,,0,# bevy_fairy — notes for agents
+rust,xsean2020/kcptun-rs,claude,1,1,claude,CLAUDE.md,17171,0,1,0,12,35,skills,1,# CLAUDE.md
+rust,study8677/vibe-forge,claude,1,1,claude,wakusei/CLAUDE.md,11,0,0,0,0,0,,0,@AGENTS.md
+rust,clafollett/fdic-bank-find-mcp-server,windsurf,1,1,windsurf,.windsurfrules,2531,0,1,0,2,15,,0,# 🚀 FDIC BankFind MCP Server Standards
+rust,tristanbf/tunnel-hub,copilot,1,1,copilot,.github/copilot-instructions.md,4124,0,1,0,4,15,,0,# TunnelHub — Project Guidelines
+rust,idobenamram/spicy,cursor,1,0,,,0,0,0,0,0,0,,0,
+rust,quazardous/tvty,claude,1,1,claude,CLAUDE.md,4333,0,1,0,0,5,,0,# tvty — agent guide
+rust,asfaload/asfaload,claude,1,1,claude,CLAUDE.md,4117,0,1,0,0,12,,0,# Project Guidelines
+rust,litepodsh/lite-explorer,claude,1,1,claude,apps/web/CLAUDE.md,10,0,0,0,0,0,,0,AGENTS.md
+rust,MisterBrookT/kaji-helm-archive,claude,1,1,claude,CLAUDE.md,3569,0,1,0,2,5,skills,1,# Kaku
+rust,jimmyhmiller/beagle,claude,1,1,claude,claude.md,9752,0,1,0,12,43,,0,# Beagle Language Project
+rust,PaceFlow/ai-engineering-analytics,claude,1,0,,,0,0,0,0,0,0,,0,
+rust,magnus919/libremeet,claude,1,1,claude,CLAUDE.md,16159,1,1,0,32,46,,0,# CLAUDE.md
+rust,jimmyhmiller/jim,claude|mcp,2,1,claude,CLAUDE.md,24604,0,1,0,0,7,,0,# editor-idea
+rust,eris-webserv/HAMP,claude,1,1,claude,CLAUDE.md,1857,0,1,0,0,5,,0,# HAMP — Project Notes
+rust,DRMacIver/claude-reliability,claude,1,1,claude,CLAUDE.md,7934,0,1,0,10,20,scripts,1,# claude-reliability
+rust,Thiago-Dantas/x4-station-designer,claude,1,1,claude,CLAUDE.md,10214,0,1,0,0,7,,0,# X4 Station Designer
+rust,codewithtim/talkytexty,claude,1,1,claude,CLAUDE.md,684,0,1,0,2,6,commands,1,# text-to-code Development Guidelines
+rust,MLTQ/OrbWeaver,claude|specstory,2,1,claude,claude.md,17306,0,1,0,14,63,,0,# OrbWeaver/Graphchan - Context Document for Claude
