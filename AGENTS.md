@@ -191,18 +191,21 @@ ended both runs, so per-language ceilings are a choice rather than a constraint.
 artefact-tier repo (275) was re-read from its committed tree and every instruction file's
 content fetched:
 
-- 218 of 275 (79%) commit a real instruction file; median 4096 chars; 177 name the repo
-  or one of its own directories; only 12 carry generic template text.
-- Only 38 (14%) are the case the tightening was aimed at: a committed `.claude/` holding
-  nothing but settings/state. Another 38 are one-line stubs (often `@AGENTS.md`).
+- 229 of 275 (83%) commit a real instruction file; median 4020 chars; 183 name the repo
+  or one of its own directories; only 14 carry generic template text.
+- Only 27 (10%) are the case the tightening was aimed at: a committed `.claude/` holding
+  nothing but settings/state. Another 39 are one-line stubs (often `@AGENTS.md`).
 - Priced rules, totals across the four languages: R0 any artefact 669, the proposed
-  two-kind rule 119, one substantial instruction file 253, that plus naming the repo 244.
-- **The two-kind rule is an over-correction**: it discards 142 single-kind repos whose one
-  artefact is a substantial instruction file (136 naming the repo), i.e. 62% of all
-  single-kind repos. Its target is 14% of the pool.
+  two-kind rule 119, one substantial instruction file 263, that plus naming the repo 250.
+- **The two-kind rule is an over-correction**: it discards 152 single-kind repos whose one
+  artefact is a substantial instruction file (142 naming the repo), i.e. 67% of all
+  single-kind repos. Its target is 10% of the pool.
 - Recommended arm rule (R3): agent commit, or a committed tool instruction file of 300+
-  chars that references this repository. Per language: TS 76, JS 69, Rust 76, Java 23.
+  chars that references this repository. Per language: TS 81, JS 69, Rust 77, Java 23.
   Optionally add the 19 tool-directory-only repos (+~5 per language).
+- Instruction files include the modern rules directories (`.cursor/rules/*.mdc`,
+  `.windsurf/rules/`, `.clinerules/`), not just the legacy single files; looking only for
+  `.cursorrules` understated the artefact tier by 11 repos.
 
 **Next data step, not started:** clone the R3 candidates plus matched artefact-free
 controls, measure lizard's four metrics (average and max CCN, average NLOC, tokens per

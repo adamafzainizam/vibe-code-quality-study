@@ -41,15 +41,20 @@ ARTIFACTS = {
 }
 ART_RE = {k: re.compile(v, re.IGNORECASE) for k, v in ARTIFACTS.items()}
 
-# One canonical instruction/state file per kind, used for the content read.
-PRIMARY = {
-    "claude": "CLAUDE.md",
-    "cursor": ".cursorrules",
-    "copilot": ".github/copilot-instructions.md",
-    "windsurf": ".windsurfrules",
-    "cline_roo": ".clinerules",
-    "aider": ".aider.conf.yml",
+# Where each tool keeps its written instructions. A tool's legacy single file and
+# its modern rules directory both count: .cursorrules is the old Cursor format and
+# .cursor/rules/*.mdc the current one, so looking only for the file understates.
+INSTR_PATHS = {
+    "claude": [r"(^|/)CLAUDE\.md$"],
+    "cursor": [r"(^|/)\.cursorrules$", r"^\.cursor/rules/.+\.(md|mdc|mdr)$"],
+    "copilot": [r"(^|/)\.github/copilot-instructions\.md$",
+                r"(^|/)\.github/instructions/.+\.md$"],
+    "windsurf": [r"(^|/)\.windsurfrules$", r"(^|/)\.windsurf/rules/.+\.md$"],
+    "cline_roo": [r"(^|/)\.clinerules$", r"(^|/)\.clinerules/.+\.md$",
+                  r"(^|/)\.roo/rules/.+\.md$"],
+    "aider": [r"(^|/)\.aider\.conf\.yml$"],
 }
+INSTR_RE = {k: [re.compile(p, re.IGNORECASE) for p in v] for k, v in INSTR_PATHS.items()}
 INIT_HEADER = re.compile(r"this file provides guidance to claude code", re.IGNORECASE)
 GENERIC = re.compile(r"\{\{|<project|\byour[ _-]project\b|\bYOUR_PROJECT_NAME\b|"
                      r"\bexample\.com\b|\bfill (this|in)\b|\bTODO: (describe|add)\b",
@@ -99,17 +104,22 @@ def analyse(full, lang, paths):
         substantive = [p for p in cdir if os.path.basename(p).lower() not in STATE_ONLY]
         row["dir_subdirs"] = "|".join(sub)
         row["dir_substantive"] = int(bool(substantive))
-    for kind, primary in PRIMARY.items():
+    for kind, patterns in INSTR_RE.items():
         if kind not in kinds:
             continue
-        cands = [p for p in paths if os.path.basename(p).lower() == os.path.basename(primary).lower()
-                 or p.lower() == primary.lower()]
+        cands = [p for p in paths if any(rx.search(p) for rx in patterns)]
         if not cands:
             continue
         cands.sort(key=lambda p: (p.count("/"), len(p)))
         text = fetch_text(full, cands[0])
         if text is None:
             continue
+        # a rules directory holds many small files; measure the whole set
+        if len(cands) > 1:
+            for extra in cands[1:6]:
+                more = fetch_text(full, extra)
+                if more:
+                    text += "\n" + more
         slug = full.split("/")[-1]
         tokens = [t for t in re.split(r"[-_.]", slug.lower()) if len(t) >= 4]
         tops = sorted({p.split("/")[0].lower() for p in paths if p.count("/") >= 1

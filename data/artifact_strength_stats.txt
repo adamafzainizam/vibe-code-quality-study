@@ -13,23 +13,23 @@ instruction file exists, that file's content was measured. Classes:
   D  no instruction file, but a tool directory with skills/commands/agents
   E  no instruction file, tool directory holds only settings or state
 
-   171  A instruction file, repo-specific
-     9  B instruction file, no repo reference
-    38  C instruction file, under 300 chars
+   177  A instruction file, repo-specific
+    13  B instruction file, no repo reference
+    39  C instruction file, under 300 chars
     19  D tool directory only, substantive
-    38  E tool directory only, state or settings
+    27  E tool directory only, state or settings
 
 language    artifact tier     A     B     C     D     E
-typescript            108    57     2    18     8    23
+typescript            108    62     6    19     8    13
 javascript             71    46     4     8     7     6
-rust                   74    51     0    10     4     9
+rust                   74    52     0    10     4     8
 java                   22    17     3     2     0     0
 
-instruction files found: 218 of 275 (79.3%)
-  median length: 4096 chars
+instruction files found: 229 of 275 (83.3%)
+  median length: 4020 chars
   carry the tool's own /init header (generated inside this repo): 46
-  carry generic template markers ('{{', 'your project', 'example.com'): 12
-  name the repo or one of its own directories: 177
+  carry generic template markers ('{{', 'your project', 'example.com'): 14
+  name the repo or one of its own directories: 183
 
 Kind combinations actually seen (top 10):
    187  claude
@@ -52,24 +52,24 @@ R2  agent commit, or an instruction file of 300+ chars
 R3  agent commit, or an instruction file of 300+ chars that names the repo
 
 language    screened    R0    R1    R2    R3
-typescript       260   214    40    78    76
+typescript       260   214    40    87    81
 javascript       260   207    37    73    69
-rust             260   177    35    76    76
+rust             260   177    35    77    77
 java             150    71     7    26    23
 
-totals: R1 119, R2 253, R3 244
+totals: R1 119, R2 263, R3 250
 
-Repos that R1 discards but R2/R3 keep: 142 carry exactly one artefact
-kind, a substantial instruction file (136 of them naming the repo
+Repos that R1 discards but R2/R3 keep: 152 carry exactly one artefact
+kind, a substantial instruction file (142 of them naming the repo
 itself). They are why the two-kind rule is expensive: it treats every
-single-kind repo as suspect, and 62% of the 228 single-kind
+single-kind repo as suspect, and 67% of the 228 single-kind
 repos commit an instruction file long enough to be a real one.
 
 Not counted by R2/R3: 19 repos whose only artefact is a tool
 directory with skills/commands/agents and no instruction file (class D). Keeping
 them is defensible; they would add ~5 candidates per language.
 
-R2 pool after a name filter for template/skill-collection words: 171 artefact-side candidates (9 named template/starter/skills/demo)
+R2 pool after a name filter for template/skill-collection words: 180 artefact-side candidates (10 named template/starter/skills/demo)
     R4YGULAR/prompt-buddy
     nikandr-surkov/ai-saas-starter
     heymegabyte/agent-skills
@@ -79,6 +79,7 @@ R2 pool after a name filter for template/skill-collection words: 171 artefact-si
     roboco-io/handson-vibecoding-demo
     skyciv/skyciv-ai-skills
     runbear-io/skills
+    vibecode/mobile-template-1
 
 Reading: the two-kind rule was aimed at bare committed state directories, and
 those are 14% of the artefact tier (class E) with instruction-file stubs and
