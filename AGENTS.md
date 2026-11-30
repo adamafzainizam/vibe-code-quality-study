@@ -171,35 +171,49 @@ rate at 250 candidates (`scripts/collect_license_base_rate.py`,
 clean-subset probe (`scripts/clean_subset_analysis.py`), the four-language screen
 (`scripts/screen_languages.py`), and `docs/second-pass-2026-11-27.md` with all of it.
 
-**Resume point: the language screen is part-finished.** `data/lang_screen.csv` holds
-729 screened candidates: TypeScript 260 (127 independent), JavaScript 169 (69), Rust
-150 (67), Java 150 (28). Target was 260 screened for TS/JS/Rust; TS is done, JS and
-Rust are not.
+**Screen is done (2026-11-30).** `data/lang_screen.csv` holds 930 screened candidates:
+260 each for TypeScript / JavaScript / Rust (the target), plus Java held at 150 from the
+previous session.
 
-Resume with:
+| language | screened | verifiable | independent (bot or artefact) |
+|---|---|---|---|
+| TypeScript | 260 | 214 | 127 (19 bot, 108 artefact) |
+| JavaScript | 260 | 207 | 94 (23 bot, 71 artefact) |
+| Rust | 260 | 177 | 99 (25 bot, 74 artefact) |
+| Java | 150 | 71 | 28 (6 bot, 22 artefact) |
 
-```
-export GITHUB_TOKEN=$(gh auth token)
-.venv/bin/python scripts/screen_languages.py --languages javascript,rust \
-    --per-lang 260 --out data/lang_screen.csv
-```
+JS and Rust reached 260 without exhausting the query families; the cap, not the supply,
+ended both runs, so per-language ceilings are a choice rather than a constraint.
 
-The script resumes from the existing CSV and skips repos already screened, so no API
-call is repeated. It rewrites the whole CSV on every accepted row, so a kill during a
-write can truncate the file; the committed snapshot restores it with
-`git checkout -- data/lang_screen.csv`. (It does not delete the file at the end.)
+**The evidence rule was measured before being tightened**
+(`scripts/probe_claude_artifact.py`, `scripts/artifact_strength.py`,
+`scripts/artifact_strength_stats.py` -> `data/artifact_strength_stats.txt`). Every
+artefact-tier repo (275) was re-read from its committed tree and every instruction file's
+content fetched:
 
-**Next data step, not started:** clone the independent candidates plus matched
-artefact-free controls, measure lizard's four metrics (average and max CCN, average
-NLOC, tokens per function), per-language hygiene, match inside language x LOC band x
-year x star band, then paired stats with language as a stratum and a heterogeneity
-test. Roughly 400 repos, a few hours unattended. radon metrics do not carry over:
-Python-only.
+- 218 of 275 (79%) commit a real instruction file; median 4096 chars; 177 name the repo
+  or one of its own directories; only 12 carry generic template text.
+- Only 38 (14%) are the case the tightening was aimed at: a committed `.claude/` holding
+  nothing but settings/state. Another 38 are one-line stubs (often `@AGENTS.md`).
+- Priced rules, totals across the four languages: R0 any artefact 669, the proposed
+  two-kind rule 119, one substantial instruction file 253, that plus naming the repo 244.
+- **The two-kind rule is an over-correction**: it discards 142 single-kind repos whose one
+  artefact is a substantial instruction file (136 naming the repo), i.e. 62% of all
+  single-kind repos. Its target is 14% of the pool.
+- Recommended arm rule (R3): agent commit, or a committed tool instruction file of 300+
+  chars that references this repository. Per language: TS 76, JS 69, Rust 76, Java 23.
+  Optionally add the 19 tool-directory-only repos (+~5 per language).
 
-**Open decisions before that step:** (1) tighten the evidence rule to "agent commit or
-two independent artefact kinds" so template forks do not count, which shrinks the pool
-and needs a re-count; (2) Java's 28 independent candidates may be too few to report as
-its own stratum, in which case drop it rather than fold it in silently.
+**Next data step, not started:** clone the R3 candidates plus matched artefact-free
+controls, measure lizard's four metrics (average and max CCN, average NLOC, tokens per
+function), per-language hygiene, match inside language x LOC band x year x star band, then
+paired stats with language as a stratum and a heterogeneity test. ~400 repos, a few hours
+unattended. radon metrics do not carry over: Python-only.
+
+**Open decisions:** (1) Java at 23 R3 candidates is too few for its own stratum, so drop
+Java rather than fold it in silently (or keep it only as a sensitivity check); (2) whether
+class-D repos (tool directory only, no instruction file) count — 19 repos, ~5 per language.
+
 
 **Waiting on Adam:** merge PR #1; the Applications reply sweep needs his Chromium
 profile released (`~/.hermes/browser-profile/chrome` is locked by another Chromium).

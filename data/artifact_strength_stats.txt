@@ -1,0 +1,88 @@
+ARTEFACT EVIDENCE: WHAT THE TOOLING ARTEFACTS ACTUALLY ARE
+======================================================================
+screened candidates: 930 across 4 languages
+tier=artifact, measured path by path: 275
+
+Every artefact-tier repo was re-read from its committed tree and, where an
+instruction file exists, that file's content was measured. Classes:
+  A  instruction file of 300+ chars that names the repo or one of its own
+     top-level directories
+  B  instruction file of 300+ chars, no repo reference (template, or a stub
+     that imports another file such as '@AGENTS.md')
+  C  instruction file under 300 chars (usually a one-line import or a marker)
+  D  no instruction file, but a tool directory with skills/commands/agents
+  E  no instruction file, tool directory holds only settings or state
+
+   171  A instruction file, repo-specific
+     9  B instruction file, no repo reference
+    38  C instruction file, under 300 chars
+    19  D tool directory only, substantive
+    38  E tool directory only, state or settings
+
+language    artifact tier     A     B     C     D     E
+typescript            108    57     2    18     8    23
+javascript             71    46     4     8     7     6
+rust                   74    51     0    10     4     9
+java                   22    17     3     2     0     0
+
+instruction files found: 218 of 275 (79.3%)
+  median length: 4096 chars
+  carry the tool's own /init header (generated inside this repo): 46
+  carry generic template markers ('{{', 'your project', 'example.com'): 12
+  name the repo or one of its own directories: 177
+
+Kind combinations actually seen (top 10):
+   187  claude
+    23  cursor
+    15  claude|mcp
+    13  claude|cursor
+    10  copilot
+     6  mcp
+     4  claude|copilot|cursor
+     4  claude|copilot
+     3  claude|cursor|mcp
+     2  windsurf
+
+ARM-DEFINITION OPTIONS, PRICED
+======================================================================
+R0  any artefact path at all, or an agent commit   (the screen's own rule)
+R1  agent commit, or two independent artefact kinds (the rule proposed before
+    this measurement, to keep template forks out)
+R2  agent commit, or an instruction file of 300+ chars
+R3  agent commit, or an instruction file of 300+ chars that names the repo
+
+language    screened    R0    R1    R2    R3
+typescript       260   214    40    78    76
+javascript       260   207    37    73    69
+rust             260   177    35    76    76
+java             150    71     7    26    23
+
+totals: R1 119, R2 253, R3 244
+
+Repos that R1 discards but R2/R3 keep: 142 carry exactly one artefact
+kind, a substantial instruction file (136 of them naming the repo
+itself). They are why the two-kind rule is expensive: it treats every
+single-kind repo as suspect, and 62% of the 228 single-kind
+repos commit an instruction file long enough to be a real one.
+
+Not counted by R2/R3: 19 repos whose only artefact is a tool
+directory with skills/commands/agents and no instruction file (class D). Keeping
+them is defensible; they would add ~5 candidates per language.
+
+R2 pool after a name filter for template/skill-collection words: 171 artefact-side candidates (9 named template/starter/skills/demo)
+    R4YGULAR/prompt-buddy
+    nikandr-surkov/ai-saas-starter
+    heymegabyte/agent-skills
+    appydave-templates/starter-nextjs-convex-ai
+    davidcastilloc/rust-webview-vst-template
+    StrategyRadar/strategyradar-chiringuito-example
+    roboco-io/handson-vibecoding-demo
+    skyciv/skyciv-ai-skills
+    runbear-io/skills
+
+Reading: the two-kind rule was aimed at bare committed state directories, and
+those are 14% of the artefact tier (class E) with instruction-file stubs and
+template text covering most of the rest (C and B). R2/R3 remove exactly that
+layer and keep the 79% of repos that commit a real instruction file, so the
+recommended rule is R3: an agent commit, or a committed tool instruction file
+of 300+ characters that references this repository.
