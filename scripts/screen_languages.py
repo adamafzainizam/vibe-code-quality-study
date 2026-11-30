@@ -138,11 +138,30 @@ def screen(repo, lang, query=""):
     return row
 
 
+def rate_budget(minimum=80):
+    """Sleep until the core hourly window resets if the budget is nearly gone.
+
+    An unattended run over thousands of candidates will hit the 5000/hour cap; when
+    it does, gh's retry gives up and the candidate is dropped as tree-failed, which
+    silently thins the pool. Waiting for the reset instead keeps the run honest.
+    """
+    data = gh(["api", "rate_limit"])
+    core = ((data or {}).get("resources") or {}).get("core") or {}
+    if core.get("remaining", 9999) >= minimum:
+        return
+    wait = max(0, int(core.get("reset", time.time()) - time.time())) + 10
+    print(f"  [budget] core remaining {core.get('remaining')}, sleeping {wait}s for reset",
+          flush=True)
+    time.sleep(min(wait, 3700))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--languages", default="typescript,javascript,rust,java")
     ap.add_argument("--per-lang", type=int, default=120,
                     help="stop after this many screened candidates per language")
+    ap.add_argument("--pages", type=int, default=2,
+                    help="search pages per query family (100 results each, API caps at 10)")
     ap.add_argument("--out", default="data/lang_screen.csv")
     args = ap.parse_args()
     if not os.environ.get("GITHUB_TOKEN") and not subprocess.run(
@@ -158,22 +177,28 @@ def main():
     for lang in [x.strip() for x in args.languages.split(",") if x.strip()]:
         seen = set()
         accepted = sum(1 for r in rows if r["language"] == lang)
-        print(f"\n== {lang}: up to {args.per_lang} screened candidates", flush=True)
+        print(f"\n== {lang}: up to {args.per_lang} screened candidates, "
+              f"{args.pages} page(s) per family, {accepted} already on disk", flush=True)
         for fam in QUERY_FAMILIES:
             if accepted >= args.per_lang:
                 break
             q = fam.format(L=lang)
-            for page in (1, 2):
+            for page in range(1, args.pages + 1):
                 if accepted >= args.per_lang:
                     break
                 data = gh(["api", "-X", "GET", "search/repositories",
                            "-f", f"q={q}", "-f", "per_page=100", "-f", f"page={page}"])
-                for repo in (data or {}).get("items", []):
+                items = (data or {}).get("items", [])
+                if not items:
+                    break  # this family is exhausted at this depth
+                for repo in items:
                     if accepted >= args.per_lang:
                         break
                     if repo.get("fork") or repo["full_name"] in seen or repo["full_name"] in seen_all:
                         continue
                     seen.add(repo["full_name"])
+                    if accepted and accepted % 40 == 0:
+                        rate_budget()
                     rec = screen(repo, lang, q)
                     if rec.get("tier") in ("size-out", "too-few-src", "tree-failed"):
                         continue
@@ -181,10 +206,12 @@ def main():
                     accepted += 1
                     print(f"  [{lang}] {rec['tier']:10s} {rec['repo']}", flush=True)
                     with _lock:
-                        with open(args.out, "w", newline="") as f:
+                        tmp = args.out + ".tmp"
+                        with open(tmp, "w", newline="") as f:
                             w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
                             w.writeheader()
                             w.writerows(rows)
+                        os.replace(tmp, args.out)
                 time.sleep(2)
 
     print("\n=== verifiable candidates per language ===")
