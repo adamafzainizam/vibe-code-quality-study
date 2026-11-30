@@ -162,6 +162,9 @@ def main():
                     help="stop after this many screened candidates per language")
     ap.add_argument("--pages", type=int, default=2,
                     help="search pages per query family (100 results each, API caps at 10)")
+    ap.add_argument("--extra-families", default="",
+                    help="semicolon-separated extra queries (use {L} for the language); "
+                         "they are walked before the six baseline families")
     ap.add_argument("--out", default="data/lang_screen.csv")
     args = ap.parse_args()
     if not os.environ.get("GITHUB_TOKEN") and not subprocess.run(
@@ -177,9 +180,11 @@ def main():
     for lang in [x.strip() for x in args.languages.split(",") if x.strip()]:
         seen = set()
         accepted = sum(1 for r in rows if r["language"] == lang)
+        families = ([f.strip() for f in args.extra_families.split(";") if f.strip()]
+                    + QUERY_FAMILIES)
         print(f"\n== {lang}: up to {args.per_lang} screened candidates, "
               f"{args.pages} page(s) per family, {accepted} already on disk", flush=True)
-        for fam in QUERY_FAMILIES:
+        for fam in families:
             if accepted >= args.per_lang:
                 break
             q = fam.format(L=lang)
